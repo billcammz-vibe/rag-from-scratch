@@ -164,3 +164,5 @@ Perseverance (rover), Opportunity (rover), Chandrayaan-3, Artemis program, Falco
 - The user chose to show the work through the repository rather than host it; screenshots
   added in `docs/`. Making it public awaits the user's confirmation
 - MIT license added (code only). Commit history rewritten to use the GitHub noreply address
+- Repository deleted by the user and recreated from the rewritten history, so the old
+  commits are no longer served. Still private
