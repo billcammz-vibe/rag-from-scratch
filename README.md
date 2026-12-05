@@ -6,6 +6,21 @@ No RAG framework: chunking, rank fusion, metrics and the prompt are plain Python
 
 Everything runs locally and free by default.
 
+**Highlights**
+
+- Hybrid search plus reranking raised nDCG@10 from 0.687 to 0.757 on 44 labelled questions.
+- The system declined all 10 questions the articles cannot answer.
+- A faithfulness check found sentences with real citations that their sources do not support,
+  and was itself measured: its judge caught 4 of 7 of them.
+
+## What it looks like
+
+| An answer with its cited source | A question the articles cannot answer |
+|---|---|
+| ![A cited answer about the Challenger accident, with source 1 opened below it](docs/ui-answer.png) | ![The page replying that it does not know, above the five sources it searched](docs/ui-no-answer.png) |
+
+These are real runs of the local web page.
+
 ## How it works
 
 ```mermaid
@@ -226,6 +241,7 @@ data/eval/       questions and labels
 src/rag/         the library and command line
 scripts/         download, reranker depth experiment, generation check
 app.py           optional web page
+docs/            screenshots
 results/         saved evaluation runs and reports
 tests/           pytest suite
 PROGRESS.md      stage-by-stage log of decisions and results
