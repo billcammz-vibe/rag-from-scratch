@@ -165,4 +165,5 @@ Perseverance (rover), Opportunity (rover), Chandrayaan-3, Artemis program, Falco
   added in `docs/`. Making it public awaits the user's confirmation
 - MIT license added (code only). Commit history rewritten to use the GitHub noreply address
 - Repository deleted by the user and recreated from the rewritten history, so the old
-  commits are no longer served. Still private
+  commits are no longer served
+- Made public on 2026-12-05 at the user's request
