@@ -1,0 +1,1250 @@
+{
+ "key": "d05a7591b148",
+ "model": "qwen3:4b-instruct",
+ "rows": [
+  {
+   "id": "q01",
+   "question": "How big across was the first artificial satellite, Sputnik 1?",
+   "expected": "58 cm (585 mm)",
+   "answerable": true,
+   "answer": "The first artificial satellite, Sputnik 1, was 58 cm (23 in) in diameter. [1]",
+   "abstained": false,
+   "sources": [
+    "sputnik-1#0000",
+    "sputnik-1#0019",
+    "sputnik-1#0004",
+    "sputnik-1#0016",
+    "apollo-11#0004"
+   ],
+   "cited": [
+    "sputnik-1#0000"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 7.530766290961765,
+   "mark": "4722adf2d6f7"
+  },
+  {
+   "id": "q02",
+   "question": "What finally happened to the world's first artificial satellite?",
+   "expected": "Burned up on reentry on 4 January 1958",
+   "answerable": true,
+   "answer": "The world's first artificial satellite, Sputnik 1, fell back into the atmosphere on 4 January 1958 due to aerodynamic drag after its three silver-zinc batteries became depleted [3].",
+   "abstained": false,
+   "sources": [
+    "apollo-11#0004",
+    "vostok-1#0001",
+    "sputnik-1#0000",
+    "sputnik-1#0019",
+    "sputnik-1#0003"
+   ],
+   "cited": [
+    "sputnik-1#0000"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 8.06108362507075,
+   "mark": "07a15beffbc8"
+  },
+  {
+   "id": "q03",
+   "question": "How long did the Vostok 1 flight last from launch to landing?",
+   "expected": "108 minutes",
+   "answerable": true,
+   "answer": "The Vostok 1 flight lasted 108 minutes from launch to landing [1].",
+   "abstained": false,
+   "sources": [
+    "vostok-1#0000",
+    "vostok-1#0020",
+    "vostok-1#0012",
+    "vostok-1#0029",
+    "vostok-1#0017"
+   ],
+   "cited": [
+    "vostok-1#0000"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 7.612370750051923,
+   "mark": "a86a15cd3ea8"
+  },
+  {
+   "id": "q04",
+   "question": "Did the first man in space stay inside his capsule all the way to the ground?",
+   "expected": "No, he ejected and parachuted separately",
+   "answerable": true,
+   "answer": "No, the first man in space did not stay inside his capsule all the way to the ground. Yuri Gagarin parachuted to the ground separately from his capsule after ejecting at 7 km (23,000 ft) altitude [1].",
+   "abstained": false,
+   "sources": [
+    "vostok-1#0000",
+    "neil-armstrong#0001",
+    "apollo-11#0005",
+    "yuri-gagarin#0000",
+    "vostok-1#0026"
+   ],
+   "cited": [
+    "vostok-1#0000"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 7.095945499953814,
+   "mark": "a5f0ef29c8c4"
+  },
+  {
+   "id": "q05",
+   "question": "How did Yuri Gagarin die?",
+   "expected": "MiG-15 crash during a flight with Vladimir Seryogin",
+   "answerable": true,
+   "answer": "Yuri Gagarin died when his MiG-15UTI crashed near the town of Kirzhach during a routine training flight, with the crash resulting from a combination of factors including outdated weather information, external fuel tanks left attached, and possibly a sudden maneuver or bird strike that led to a spin [1]. The investigation concluded that the aircraft entered a spin, either due to a bird strike or a sudden move to avoid another aircraft, and the crew lost consciousness, leading to the crash [4]. Another theory suggests that an open cabin air vent caused oxygen deprivation, leading the crew to execute a rapid dive that caused them to lose consciousness and crash [4].",
+   "abstained": false,
+   "sources": [
+    "yuri-gagarin#0026",
+    "yuri-gagarin#0028",
+    "yuri-gagarin#0029",
+    "yuri-gagarin#0027",
+    "yuri-gagarin#0001"
+   ],
+   "cited": [
+    "yuri-gagarin#0026",
+    "yuri-gagarin#0027"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 11.01852083299309,
+   "mark": "4bf69c1de9e1"
+  },
+  {
+   "id": "q06",
+   "question": "What were the first words Neil Armstrong said on stepping onto the Moon?",
+   "expected": "One small step...",
+   "answerable": true,
+   "answer": "The first words Neil Armstrong said on stepping onto the Moon were, \"That's one small step for [a] man, one giant leap for mankind.\" [1]",
+   "abstained": false,
+   "sources": [
+    "neil-armstrong#0042",
+    "neil-armstrong#0069",
+    "neil-armstrong#0002",
+    "neil-armstrong#0043",
+    "neil-armstrong#0041"
+   ],
+   "cited": [
+    "neil-armstrong#0042"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 7.948059417074546,
+   "mark": "8a9cf8d2462c"
+  },
+  {
+   "id": "q07",
+   "question": "How much did the Apollo program cost?",
+   "expected": "$25.4 billion",
+   "answerable": true,
+   "answer": "The Apollo program cost $25.4 billion or approximately $257 billion (2023) using improved cost analysis [1].",
+   "abstained": false,
+   "sources": [
+    "apollo-program#0063",
+    "apollo-program#0064",
+    "skylab#0068",
+    "space-shuttle-program#0008",
+    "space-shuttle-program#0010"
+   ],
+   "cited": [
+    "apollo-program#0063"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 6.549273542012088,
+   "mark": "8ac131df2f9d"
+  },
+  {
+   "id": "q08",
+   "question": "How much lunar material did the Apollo 11 astronauts bring up to the lunar module in their sample boxes?",
+   "expected": "21.55 kg",
+   "answerable": true,
+   "answer": "The Apollo 11 astronauts brought up 21.55 kilograms (47.5 lb) of lunar surface material in their sample boxes [1].",
+   "abstained": false,
+   "sources": [
+    "apollo-11#0056",
+    "apollo-11#0086",
+    "apollo-program#0061",
+    "apollo-11#0073",
+    "apollo-program#0027"
+   ],
+   "cited": [
+    "apollo-11#0056"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 7.73826633405406,
+   "mark": "6e7283a1212a"
+  },
+  {
+   "id": "q09",
+   "question": "Which Apollo 11 crew member stayed in orbit while the other two walked on the Moon?",
+   "expected": "Michael Collins",
+   "answerable": true,
+   "answer": "Michael Collins stayed in orbit while Neil Armstrong and Buzz Aldrin walked on the Moon [1][2][4].",
+   "abstained": false,
+   "sources": [
+    "apollo-11#0001",
+    "apollo-13#0003",
+    "apollo-11#0000",
+    "apollo-program#0000",
+    "apollo-program#0034"
+   ],
+   "cited": [
+    "apollo-11#0001",
+    "apollo-13#0003",
+    "apollo-program#0000"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 7.546404000022449,
+   "mark": "bfe30a566e36"
+  },
+  {
+   "id": "q10",
+   "question": "What caused the explosion on Apollo 13?",
+   "expected": "Stirring oxygen tank ignited damaged wire insulation",
+   "answerable": true,
+   "answer": "A routine stir of an oxygen tank ignited damaged wire insulation inside it, causing an explosion that vented the contents of both of the SM's oxygen tanks to space [1]. The board found that Swigert's activation of the Oxygen Tank 2 fan at the request of Mission Control caused an electric arc that set the tank on fire [2]. A 28-volt thermostat switch in an oxygen tank, which was supposed to have been replaced with a 65-volt version, led to the explosion [4].",
+   "abstained": false,
+   "sources": [
+    "apollo-13#0000",
+    "apollo-13#0049",
+    "apollo-13#0021",
+    "neil-armstrong#0051",
+    "apollo-13#0040"
+   ],
+   "cited": [
+    "apollo-13#0000",
+    "apollo-13#0049",
+    "neil-armstrong#0051"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 10.484034499968402,
+   "mark": "055e09edb5d2"
+  },
+  {
+   "id": "q11",
+   "question": "How did the Apollo 13 crew cope with carbon dioxide building up in their lifeboat module?",
+   "expected": "Improvised adapter ('the mailbox') for CM canisters",
+   "answerable": true,
+   "answer": "The crew coped with carbon dioxide building up in their lifeboat module by improvising a solution using plastic covers ripped from procedure manuals, duct tape, and other available items on the spacecraft. NASA engineers referred to this device as \"the mailbox,\" and the procedure for building it was read to the crew by CAPCOM Joseph Kerwin, after which Swigert and Haise constructed it, resulting in a drop in carbon dioxide levels [2].",
+   "abstained": false,
+   "sources": [
+    "apollo-13#0001",
+    "apollo-13#0033",
+    "apollo-13#0028",
+    "apollo-program#0023",
+    "apollo-13#0000"
+   ],
+   "cited": [
+    "apollo-13#0033"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 9.041935916990042,
+   "mark": "52e62ec85b09"
+  },
+  {
+   "id": "q12",
+   "question": "Where did the debris from America's first space station end up when it fell?",
+   "expected": "Indian Ocean and Western Australia",
+   "answerable": true,
+   "answer": "The debris from America's first space station, Skylab, landed in an almost unpopulated area, but specific locations are not detailed in the provided sources. However, one piece of debris was found at Stan Thornton's home in Esperance, Australia [3].",
+   "abstained": false,
+   "sources": [
+    "space-shuttle-columbia-disaster#0027",
+    "skylab#0069",
+    "skylab#0057",
+    "space-shuttle-columbia-disaster#0029",
+    "space-shuttle-challenger-disaster#0034"
+   ],
+   "cited": [
+    "skylab#0057"
+   ],
+   "invalid": [],
+   "evidence_retrieved": false,
+   "cites_evidence": false,
+   "seconds": 8.923992000054568,
+   "mark": "533895ad3724"
+  },
+  {
+   "id": "q13",
+   "question": "Which cargo spacecraft crashed into Mir and depressurised the Spektr module?",
+   "expected": "Progress M-34",
+   "answerable": true,
+   "answer": "Progress M-34 crashed into Mir and depressurised the Spektr module [1]. This event occurred during the second test of the Progress manual docking system, TORU [4].",
+   "abstained": false,
+   "sources": [
+    "mir#0071",
+    "mir#0034",
+    "mir#0055",
+    "mir#0054",
+    "mir#0012"
+   ],
+   "cited": [
+    "mir#0071",
+    "mir#0054"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 7.324745332938619,
+   "mark": "cda88352badd"
+  },
+  {
+   "id": "q14",
+   "question": "Who holds the record for the longest single spaceflight, and how long was it?",
+   "expected": "Valeri Polyakov, 437 days",
+   "answerable": true,
+   "answer": "Valeri Polyakov holds the record for the longest single spaceflight, which lasted 437 days [5].",
+   "abstained": false,
+   "sources": [
+    "vostok-1#0029",
+    "vostok-1#0000",
+    "apollo-program#0057",
+    "mir#0030",
+    "mir#0000"
+   ],
+   "cited": [
+    "mir#0000"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 7.852918416960165,
+   "mark": "13722236dd1e"
+  },
+  {
+   "id": "q15",
+   "question": "When did people first begin living on the International Space Station?",
+   "expected": "2 November 2000, Expedition 1",
+   "answerable": true,
+   "answer": "People first began living on the International Space Station in November 2000, when the first crew, Expedition 1, arrived aboard Soyuz TM-31 [5]. This followed the launch of the Zvezda module, which provided living quarters and life-support systems [5].",
+   "abstained": false,
+   "sources": [
+    "international-space-station#0003",
+    "international-space-station#0022",
+    "international-space-station#0005",
+    "mir#0000",
+    "international-space-station#0023"
+   ],
+   "cited": [
+    "international-space-station#0023"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 11.22283166705165,
+   "mark": "5156670ca45b"
+  },
+  {
+   "id": "q16",
+   "question": "Where do short-term visitors to the ISS sleep?",
+   "expected": "Tethered sleeping bags on walls or in their spacecraft",
+   "answerable": true,
+   "answer": "Short-term visitors to the ISS sleep in tethered sleeping bags attached to available wall space or inside their spacecraft. [1]",
+   "abstained": false,
+   "sources": [
+    "international-space-station#0110",
+    "international-space-station#0071",
+    "international-space-station#0111",
+    "international-space-station#0109",
+    "international-space-station#0068"
+   ],
+   "cited": [
+    "international-space-station#0110"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 11.41297183407005,
+   "mark": "a2a2bfa99f40"
+  },
+  {
+   "id": "q17",
+   "question": "How many missions did the Space Shuttle fly in total?",
+   "expected": "135",
+   "answerable": true,
+   "answer": "The Space Shuttle flew a total of 135 missions [1][2].",
+   "abstained": false,
+   "sources": [
+    "space-shuttle-program#0000",
+    "space-shuttle-program#0005",
+    "space-shuttle-program#0001",
+    "mir#0025",
+    "space-shuttle-program#0010"
+   ],
+   "cited": [
+    "space-shuttle-program#0000",
+    "space-shuttle-program#0005"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 13.898851957987063,
+   "mark": "88db78dddecb"
+  },
+  {
+   "id": "q18",
+   "question": "Why did the Space Shuttle Challenger break apart?",
+   "expected": "O-ring seal failure in a right SRB joint",
+   "answerable": true,
+   "answer": "The Space Shuttle Challenger broke apart because the record-low temperatures on the morning of the launch had stiffened the rubber O-rings, reducing their ability to seal the joints [1]. Shortly after liftoff, the seals were breached, allowing hot pressurized gas from within the SRB to leak through the joint and burn through the aft attachment strut connecting it to the external tank, leading to the collapse of the external tank's internal structures and the rotation of the SRB, which propelled the shuttle stack into a direction where aerodynamic forces tore the orbiter apart [3].",
+   "abstained": false,
+   "sources": [
+    "space-shuttle-challenger-disaster#0000",
+    "space-shuttle-challenger-disaster#0023",
+    "space-shuttle-challenger-disaster#0001",
+    "space-shuttle-challenger-disaster#0005",
+    "space-shuttle-columbia-disaster#0000"
+   ],
+   "cited": [
+    "space-shuttle-challenger-disaster#0000",
+    "space-shuttle-challenger-disaster#0001"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 17.833482082933187,
+   "mark": "f3c387c7e75a"
+  },
+  {
+   "id": "q19",
+   "question": "How did a famous physicist show on television why cold weather mattered in the Challenger accident?",
+   "expected": "Feynman put rubber in cold water",
+   "answerable": true,
+   "answer": "Feynman demonstrated the loss of rubber's elasticity in cold temperatures using a glass of cold water and a piece of rubber during a televised hearing on February 11 [2].",
+   "abstained": false,
+   "sources": [
+    "space-shuttle-challenger-disaster#0040",
+    "space-shuttle-challenger-disaster#0044",
+    "space-shuttle-challenger-disaster#0010",
+    "space-shuttle-challenger-disaster#0014",
+    "space-shuttle-program#0012"
+   ],
+   "cited": [
+    "space-shuttle-challenger-disaster#0044"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 20.03104449994862,
+   "mark": "80c617530a4b"
+  },
+  {
+   "id": "q20",
+   "question": "What damaged Columbia's wing during its final launch?",
+   "expected": "Insulating foam from the external tank",
+   "answerable": true,
+   "answer": "A piece of foam separating from the external tank struck the leading edge of the orbiter's left wing during launch, puncturing one of the reinforced carbon-carbon (RCC) panels and damaging the wing [5]. This foam strike occurred moments after liftoff and caused the wing to be compromised [2].",
+   "abstained": false,
+   "sources": [
+    "space-shuttle-columbia-disaster#0012",
+    "space-shuttle-columbia-disaster#0000",
+    "space-shuttle-columbia-disaster#0006",
+    "space-shuttle-challenger-disaster#0052",
+    "space-shuttle-program#0014"
+   ],
+   "cited": [
+    "space-shuttle-columbia-disaster#0000",
+    "space-shuttle-program#0014"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 21.771945500047877,
+   "mark": "72f0b20c1adf"
+  },
+  {
+   "id": "q21",
+   "question": "What message did the Voyager probes carry for any aliens who might find them?",
+   "expected": "Golden Record with pictures and sounds of Earth",
+   "answerable": true,
+   "answer": "The Voyager probes carried a golden phonograph record containing pictures and sounds of Earth, symbolic directions on the cover for playing the record, and data detailing the location of Earth, intended as a combination time capsule and an interstellar message to any civilization that might recover them [1]. The record includes greetings from people such as the Secretary-General of the United Nations, sounds of whales, a baby crying, waves breaking, and a medley of music from different cultures and eras, along with greetings in 55 different languages, designed to portray the richness of life on Earth and stand as a testament to human creativity and the desire to connect with the cosmos [2].",
+   "abstained": false,
+   "sources": [
+    "voyager-program#0026",
+    "voyager-1#0039",
+    "voyager-2#0022",
+    "voyager-1#0036",
+    "voyager-program#0006"
+   ],
+   "cited": [
+    "voyager-program#0026",
+    "voyager-1#0039"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 28.888967833016068,
+   "mark": "1836cfbae879"
+  },
+  {
+   "id": "q22",
+   "question": "Which Voyager spacecraft took the Pale Blue Dot photograph, and when?",
+   "expected": "Voyager 1, 14 February 1990",
+   "answerable": true,
+   "answer": "The Voyager 1 spacecraft took the Pale Blue Dot photograph on February 14, 1990 [1][2].",
+   "abstained": false,
+   "sources": [
+    "voyager-program#0027",
+    "voyager-1#0017",
+    "cassini-huygens#0057",
+    "voyager-1#0021",
+    "voyager-2#0000"
+   ],
+   "cited": [
+    "voyager-program#0027",
+    "voyager-1#0017"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 17.41740054206457,
+   "mark": "13962c3b73c0"
+  },
+  {
+   "id": "q23",
+   "question": "When did Voyager 2 make its closest approach to Neptune?",
+   "expected": "August 25, 1989",
+   "answerable": true,
+   "answer": "Voyager 2 made its closest approach to Neptune on August 25, 1989 [1].",
+   "abstained": false,
+   "sources": [
+    "voyager-2#0018",
+    "voyager-2#0015",
+    "voyager-2#0019",
+    "voyager-2#0011",
+    "voyager-2#0013"
+   ],
+   "cited": [
+    "voyager-2#0018"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 20.197775917011313,
+   "mark": "819b7bc669ca"
+  },
+  {
+   "id": "q24",
+   "question": "When was the last signal from Pioneer 10 received?",
+   "expected": "January 23, 2003",
+   "answerable": true,
+   "answer": "The last signal from Pioneer 10 was received on January 23, 2003 [1][2].",
+   "abstained": false,
+   "sources": [
+    "pioneer-10#0001",
+    "pioneer-10#0019",
+    "pioneer-10#0020",
+    "pioneer-10#0014",
+    "pioneer-10#0015"
+   ],
+   "cited": [
+    "pioneer-10#0001",
+    "pioneer-10#0019"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 15.345425084000453,
+   "mark": "632ec81c3a62"
+  },
+  {
+   "id": "q25",
+   "question": "What equipment failure limited how fast the Galileo Jupiter probe could send data home?",
+   "expected": "High-gain antenna failed to deploy",
+   "answerable": true,
+   "answer": "The failure of the high-gain antenna to deploy limited how fast the Galileo Jupiter probe could send data home, so the low-gain antenna was used instead, limiting data transfer to slower bit rates [1].",
+   "abstained": false,
+   "sources": [
+    "galileo-spacecraft#0013",
+    "galileo-spacecraft#0001",
+    "juno-spacecraft#0034",
+    "galileo-spacecraft#0030",
+    "galileo-spacecraft#0000"
+   ],
+   "cited": [
+    "galileo-spacecraft#0013"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 11.072084999992512,
+   "mark": "9d979d567733"
+  },
+  {
+   "id": "q26",
+   "question": "Why was the Galileo spacecraft deliberately destroyed?",
+   "expected": "To avoid contaminating Jupiter's moons (Europa)",
+   "answerable": true,
+   "answer": "The Galileo spacecraft was deliberately destroyed to prevent forward contamination of possible life on Jupiter's moon Europa [2]. This action was taken because of the risk that the spacecraft could introduce Earth-based microbes to Europa, which might harbor extraterrestrial life [1].",
+   "abstained": false,
+   "sources": [
+    "galileo-spacecraft#0001",
+    "galileo-spacecraft#0031",
+    "galileo-spacecraft#0006",
+    "galileo-spacecraft#0000",
+    "galileo-spacecraft#0005"
+   ],
+   "cited": [
+    "galileo-spacecraft#0001",
+    "galileo-spacecraft#0031"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 16.33956637501251,
+   "mark": "c5d7b7c4d55a"
+  },
+  {
+   "id": "q27",
+   "question": "On what date did the Huygens lander touch down on Titan?",
+   "expected": "14 January 2005",
+   "answerable": true,
+   "answer": "The Huygens lander touched down on Titan on January 14, 2005 [1].",
+   "abstained": false,
+   "sources": [
+    "cassini-huygens#0043",
+    "cassini-huygens#0002",
+    "cassini-huygens#0042",
+    "cassini-huygens#0000",
+    "cassini-huygens#0031"
+   ],
+   "cited": [
+    "cassini-huygens#0043"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 16.10028762498405,
+   "mark": "5b46aa2e8261"
+  },
+  {
+   "id": "q28",
+   "question": "How did the Cassini mission end?",
+   "expected": "Deliberately entered Saturn's atmosphere, 15 Sep 2017",
+   "answerable": true,
+   "answer": "The Cassini mission ended when the spacecraft was deliberately directed into Saturn's upper atmosphere on September 15, 2017, to prevent any potential contamination of Saturn's moons [2]. This final phase, known as the Grand Finale, involved a series of close passes near Saturn's rings before the spacecraft burned up in the atmosphere [3].",
+   "abstained": false,
+   "sources": [
+    "cassini-huygens#0003",
+    "cassini-huygens#0001",
+    "cassini-huygens#0062",
+    "cassini-huygens#0008",
+    "cassini-huygens#0002"
+   ],
+   "cited": [
+    "cassini-huygens#0001",
+    "cassini-huygens#0062"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 19.418401415925473,
+   "mark": "0a59b9b163f5"
+  },
+  {
+   "id": "q29",
+   "question": "Whose remains are travelling aboard the New Horizons probe?",
+   "expected": "Clyde Tombaugh's ashes",
+   "answerable": true,
+   "answer": "Clyde Tombaugh's ashes are aboard the spacecraft to commemorate his discovery of Pluto in 1930 [1].",
+   "abstained": false,
+   "sources": [
+    "new-horizons#0009",
+    "new-horizons#0080",
+    "voyager-1#0038",
+    "new-horizons#0000",
+    "new-horizons#0002"
+   ],
+   "cited": [
+    "new-horizons#0009"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 13.28550070791971,
+   "mark": "3bdbab1c8839"
+  },
+  {
+   "id": "q30",
+   "question": "Unlike earlier outer-planet missions, how is the Juno spacecraft powered?",
+   "expected": "Solar panels",
+   "answerable": true,
+   "answer": "Unlike earlier outer-planet missions, which used radioisotope thermoelectric generators (RTG) for power, Juno is powered by solar panels [2]. This shift was made possible by advances in solar cell technology and the global shortage of plutonium-238, making solar panels economically preferable for use at Jupiter's distance from the Sun [2].",
+   "abstained": false,
+   "sources": [
+    "juno-spacecraft#0001",
+    "juno-spacecraft#0031",
+    "juno-spacecraft#0012",
+    "juno-spacecraft#0006",
+    "juno-spacecraft#0000"
+   ],
+   "cited": [
+    "juno-spacecraft#0031"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 18.162385415984318,
+   "mark": "59e08c631ae1"
+  },
+  {
+   "id": "q31",
+   "question": "How are Juno's electronics protected from Jupiter's radiation?",
+   "expected": "Titanium radiation vault",
+   "answerable": true,
+   "answer": "Juno's electronics are protected from Jupiter's radiation by the Juno Radiation Vault, which has 1-centimeter-thick titanium walls that reduce incoming radiation by a factor of 800 [1]. This radiation shielding is designed to protect the spacecraft's electronics during its mission [2].",
+   "abstained": false,
+   "sources": [
+    "juno-spacecraft#0011",
+    "skylab#0030",
+    "juno-spacecraft#0032",
+    "juno-spacecraft#0029",
+    "juno-spacecraft#0015"
+   ],
+   "cited": [
+    "juno-spacecraft#0011",
+    "skylab#0030"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 13.677910208003595,
+   "mark": "5f4166453877"
+  },
+  {
+   "id": "q32",
+   "question": "What was the first probe to successfully land on a comet, and how long did its battery last?",
+   "expected": "Philae; two days",
+   "answerable": true,
+   "answer": "The first probe to successfully land on a comet was the Philae lander, which was part of the Rosetta mission [5]. Its battery power ran out two days after landing, which was well before much of the planned science objectives could be attempted [2].",
+   "abstained": false,
+   "sources": [
+    "rosetta-spacecraft#0017",
+    "rosetta-spacecraft#0000",
+    "rosetta-spacecraft#0002",
+    "parker-solar-probe#0024",
+    "rosetta-spacecraft#0003"
+   ],
+   "cited": [
+    "rosetta-spacecraft#0000",
+    "rosetta-spacecraft#0003"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 16.201475500012748,
+   "mark": "7e60a19dbd0e"
+  },
+  {
+   "id": "q33",
+   "question": "How fast was the Parker Solar Probe moving at its closest approach to the Sun in 2024?",
+   "expected": "690,000 km/h (191 km/s)",
+   "answerable": true,
+   "answer": "At its closest approach in 2024, the Parker Solar Probe was moving at a speed of 690,000 km/h (430,000 mph) or 191 km/s [1]. This speed is also stated as 0.064% the speed of light [1].",
+   "abstained": false,
+   "sources": [
+    "parker-solar-probe#0000",
+    "parker-solar-probe#0001",
+    "parker-solar-probe#0010",
+    "parker-solar-probe#0025",
+    "new-horizons#0080"
+   ],
+   "cited": [
+    "parker-solar-probe#0000"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 17.335582125000656,
+   "mark": "a4fc94f9e4bb"
+  },
+  {
+   "id": "q34",
+   "question": "What was wrong with the Hubble Space Telescope's mirror after launch?",
+   "expected": "Ground to wrong shape; spherical aberration",
+   "answerable": true,
+   "answer": "The primary mirror had been polished to the wrong shape, with the outer perimeter too flat by about 2200 nanometers, introducing severe spherical aberration [1]. This flaw caused light reflecting off the edge of the mirror to focus at a different point than light reflecting off the center, resulting in images that were drastically lower in quality than expected [1].",
+   "abstained": false,
+   "sources": [
+    "hubble-space-telescope#0030",
+    "hubble-space-telescope#0001",
+    "hubble-space-telescope#0032",
+    "hubble-space-telescope#0033",
+    "hubble-space-telescope#0034"
+   ],
+   "cited": [
+    "hubble-space-telescope#0030"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 17.602636665920727,
+   "mark": "acfa911e070c"
+  },
+  {
+   "id": "q35",
+   "question": "How large is the primary mirror of the James Webb Space Telescope?",
+   "expected": "6.5 m",
+   "answerable": true,
+   "answer": "The primary mirror of the James Webb Space Telescope is 6.5 meters (21 feet) in diameter [1][2][4].",
+   "abstained": false,
+   "sources": [
+    "james-webb-space-telescope#0010",
+    "james-webb-space-telescope#0003",
+    "james-webb-space-telescope#0011",
+    "james-webb-space-telescope#0001",
+    "james-webb-space-telescope#0053"
+   ],
+   "cited": [
+    "james-webb-space-telescope#0010",
+    "james-webb-space-telescope#0003",
+    "james-webb-space-telescope#0001"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 14.451612917007878,
+   "mark": "a37f23aa25dc"
+  },
+  {
+   "id": "q36",
+   "question": "Which rocket launched the James Webb Space Telescope?",
+   "expected": "Ariane 5",
+   "answerable": true,
+   "answer": "The James Webb Space Telescope was launched on an Ariane 5 rocket [1].",
+   "abstained": false,
+   "sources": [
+    "james-webb-space-telescope#0048",
+    "james-webb-space-telescope#0052",
+    "james-webb-space-telescope#0050",
+    "james-webb-space-telescope#0049",
+    "james-webb-space-telescope#0051"
+   ],
+   "cited": [
+    "james-webb-space-telescope#0048"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 13.328273333027028,
+   "mark": "fecdbe51a7c1"
+  },
+  {
+   "id": "q37",
+   "question": "Why was the Kepler telescope finally retired?",
+   "expected": "Ran out of fuel (2018)",
+   "answerable": true,
+   "answer": "The Kepler telescope was finally retired because it ran out of fuel after nine and a half years of operation [2]. This depletion of its reaction control system fuel led to the official retirement announcement by NASA on October 30, 2018 [2][5].",
+   "abstained": false,
+   "sources": [
+    "kepler-space-telescope#0069",
+    "kepler-space-telescope#0000",
+    "kepler-space-telescope#0018",
+    "kepler-space-telescope#0001",
+    "kepler-space-telescope#0037"
+   ],
+   "cited": [
+    "kepler-space-telescope#0000",
+    "kepler-space-telescope#0037"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 14.734103708993644,
+   "mark": "db77c105b760"
+  },
+  {
+   "id": "q38",
+   "question": "What fuels the Curiosity rover's power source?",
+   "expected": "4.8 kg plutonium-238 dioxide",
+   "answerable": true,
+   "answer": "The Curiosity rover's power source is fueled by 4.8 kg (11 lb) of plutonium-238 dioxide [2].",
+   "abstained": false,
+   "sources": [
+    "curiosity-rover#0007",
+    "curiosity-rover#0006",
+    "perseverance-rover#0010",
+    "curiosity-rover#0008",
+    "perseverance-rover#0008"
+   ],
+   "cited": [
+    "curiosity-rover#0006"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 17.37447766691912,
+   "mark": "055f356bbdf4"
+  },
+  {
+   "id": "q39",
+   "question": "Which aircraft made the first powered, controlled flight on another planet?",
+   "expected": "Ingenuity helicopter",
+   "answerable": true,
+   "answer": "The Ingenuity helicopter made the first powered, controlled flight on another planet [1].",
+   "abstained": false,
+   "sources": [
+    "perseverance-rover#0015",
+    "falcon-9#0010",
+    "neil-armstrong#0017",
+    "falcon-9#0034",
+    "falcon-9#0021"
+   ],
+   "cited": [
+    "perseverance-rover#0015"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 16.115840542013757,
+   "mark": "726dd609ccef"
+  },
+  {
+   "id": "q40",
+   "question": "How much oxygen did the MOXIE experiment produce on Mars?",
+   "expected": "122 grams",
+   "answerable": true,
+   "answer": "The MOXIE experiment produced 122 grams of oxygen from carbon dioxide on Mars [2][3].",
+   "abstained": false,
+   "sources": [
+    "perseverance-rover#0012",
+    "perseverance-rover#0007",
+    "perseverance-rover#0006",
+    "perseverance-rover#0000",
+    "international-space-station#0057"
+   ],
+   "cited": [
+    "perseverance-rover#0007",
+    "perseverance-rover#0006"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 15.936596208019182,
+   "mark": "b078d0fb7d30"
+  },
+  {
+   "id": "q41",
+   "question": "What made contact with the Opportunity rover stop in 2018?",
+   "expected": "Planet-wide dust storm",
+   "answerable": true,
+   "answer": "Contact with the Opportunity rover stopped in 2018 due to a large planetary-scale dust storm that covered its solar panels, preventing them from generating enough power to maintain communications [1]. The last contact was on June 10, 2018, when the rover's solar panels were no longer generating sufficient power [2].",
+   "abstained": false,
+   "sources": [
+    "opportunity-rover#0001",
+    "opportunity-rover#0009",
+    "opportunity-rover#0010",
+    "opportunity-rover#0000",
+    "opportunity-rover#0017"
+   ],
+   "cited": [
+    "opportunity-rover#0001",
+    "opportunity-rover#0009"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 17.902107249945402,
+   "mark": "bea113d1aa7f"
+  },
+  {
+   "id": "q42",
+   "question": "Near which part of the Moon did Chandrayaan-3 land?",
+   "expected": "South pole, 69°S",
+   "answerable": true,
+   "answer": "Chandrayaan-3 landed near the lunar south pole, at 69°S [1].",
+   "abstained": false,
+   "sources": [
+    "chandrayaan-3#0000",
+    "chandrayaan-3#0040",
+    "chandrayaan-3#0017",
+    "chandrayaan-3#0043",
+    "chandrayaan-3#0041"
+   ],
+   "cited": [
+    "chandrayaan-3#0000"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 12.31871937494725,
+   "mark": "3f78e4070235"
+  },
+  {
+   "id": "q43",
+   "question": "When did a Falcon 9 booster first land vertically after a flight?",
+   "expected": "Flight 20, December 2015",
+   "answerable": true,
+   "answer": "The first time a Falcon 9 booster achieved a controlled vertical landing after a flight was on flight 20 in December 2015 [1][2].",
+   "abstained": false,
+   "sources": [
+    "falcon-9#0036",
+    "falcon-9#0000",
+    "falcon-9#0037",
+    "falcon-9#0047",
+    "falcon-9#0046"
+   ],
+   "cited": [
+    "falcon-9#0036",
+    "falcon-9#0000"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 13.584733959054574,
+   "mark": "a6e26500f119"
+  },
+  {
+   "id": "q44",
+   "question": "How many astronauts flew around the Moon on Artemis II?",
+   "expected": "Four",
+   "answerable": true,
+   "answer": "Four astronauts flew around the Moon on Artemis II [1].",
+   "abstained": false,
+   "sources": [
+    "artemis-program#0001",
+    "space-shuttle-program#0025",
+    "artemis-program#0014",
+    "artemis-program#0004",
+    "artemis-program#0005"
+   ],
+   "cited": [
+    "artemis-program#0001"
+   ],
+   "invalid": [],
+   "evidence_retrieved": true,
+   "cites_evidence": true,
+   "seconds": 10.740040291915648,
+   "mark": "4cebc4fd2351"
+  },
+  {
+   "id": "u01",
+   "question": "How much did China's Tiangong space station cost to build?",
+   "expected": null,
+   "answerable": false,
+   "answer": "I don't know based on the provided documents.",
+   "abstained": true,
+   "sources": [
+    "international-space-station#0127",
+    "international-space-station#0000",
+    "skylab#0068",
+    "falcon-9#0047",
+    "international-space-station#0123"
+   ],
+   "cited": [],
+   "invalid": [],
+   "evidence_retrieved": false,
+   "cites_evidence": false,
+   "seconds": 1.72356962505728,
+   "mark": "96184361d121"
+  },
+  {
+   "id": "u03",
+   "question": "What was Yuri Gagarin's blood type?",
+   "expected": null,
+   "answerable": false,
+   "answer": "I don't know based on the provided documents.",
+   "abstained": true,
+   "sources": [
+    "yuri-gagarin#0000",
+    "yuri-gagarin#0002",
+    "yuri-gagarin#0023",
+    "yuri-gagarin#0031",
+    "yuri-gagarin#0004"
+   ],
+   "cited": [],
+   "invalid": [],
+   "evidence_retrieved": false,
+   "cites_evidence": false,
+   "seconds": 12.29205595899839,
+   "mark": "724b696b488d"
+  },
+  {
+   "id": "u04",
+   "question": "How much did it cost to build Sputnik 1?",
+   "expected": null,
+   "answerable": false,
+   "answer": "I don't know based on the provided documents.",
+   "abstained": true,
+   "sources": [
+    "sputnik-1#0013",
+    "sputnik-1#0000",
+    "sputnik-1#0033",
+    "sputnik-1#0007",
+    "sputnik-1#0001"
+   ],
+   "cited": [],
+   "invalid": [],
+   "evidence_retrieved": false,
+   "cites_evidence": false,
+   "seconds": 12.227394958026707,
+   "mark": "907d7a4d7eb5"
+  },
+  {
+   "id": "u05",
+   "question": "What was Neil Armstrong's favourite food?",
+   "expected": null,
+   "answerable": false,
+   "answer": "I don't know based on the provided documents.",
+   "abstained": true,
+   "sources": [
+    "neil-armstrong#0000",
+    "neil-armstrong#0056",
+    "neil-armstrong#0060",
+    "neil-armstrong#0071",
+    "neil-armstrong#0070"
+   ],
+   "cited": [],
+   "invalid": [],
+   "evidence_retrieved": false,
+   "cites_evidence": false,
+   "seconds": 12.47896545799449,
+   "mark": "53d36ffb80d8"
+  },
+  {
+   "id": "u06",
+   "question": "What is the top driving speed of the Perseverance rover?",
+   "expected": null,
+   "answerable": false,
+   "answer": "I don't know based on the provided documents.",
+   "abstained": true,
+   "sources": [
+    "perseverance-rover#0023",
+    "perseverance-rover#0011",
+    "perseverance-rover#0020",
+    "perseverance-rover#0008",
+    "perseverance-rover#0000"
+   ],
+   "cited": [],
+   "invalid": [],
+   "evidence_retrieved": false,
+   "cites_evidence": false,
+   "seconds": 10.264350416953675,
+   "mark": "f97369556239"
+  },
+  {
+   "id": "u07",
+   "question": "What did Valentina Tereshkova eat during her spaceflight?",
+   "expected": null,
+   "answerable": false,
+   "answer": "I don't know based on the provided documents.",
+   "abstained": true,
+   "sources": [
+    "international-space-station#0114",
+    "international-space-station#0115",
+    "yuri-gagarin#0024",
+    "neil-armstrong#0026",
+    "yuri-gagarin#0023"
+   ],
+   "cited": [],
+   "invalid": [],
+   "evidence_retrieved": false,
+   "cites_evidence": false,
+   "seconds": 11.41550595802255,
+   "mark": "23a8423e05f8"
+  },
+  {
+   "id": "u08",
+   "question": "Who painted the Mona Lisa?",
+   "expected": null,
+   "answerable": false,
+   "answer": "I don't know based on the provided documents.",
+   "abstained": true,
+   "sources": [
+    "yuri-gagarin#0038",
+    "yuri-gagarin#0037",
+    "space-shuttle-challenger-disaster#0053",
+    "apollo-13#0010",
+    "new-horizons#0029"
+   ],
+   "cited": [],
+   "invalid": [],
+   "evidence_retrieved": false,
+   "cites_evidence": false,
+   "seconds": 11.810375459026545,
+   "mark": "cec01c0264b0"
+  },
+  {
+   "id": "u09",
+   "question": "What is the capital of Australia?",
+   "expected": null,
+   "answerable": false,
+   "answer": "I don't know based on the provided documents.",
+   "abstained": true,
+   "sources": [
+    "skylab#0070",
+    "space-shuttle-challenger-disaster#0061",
+    "skylab#0056",
+    "apollo-11#0046",
+    "skylab#0069"
+   ],
+   "cited": [],
+   "invalid": [],
+   "evidence_retrieved": false,
+   "cites_evidence": false,
+   "seconds": 9.673498584073968,
+   "mark": "7010167900a0"
+  },
+  {
+   "id": "u10",
+   "question": "How many people has SpaceX's Starship carried to Mars?",
+   "expected": null,
+   "answerable": false,
+   "answer": "I don't know based on the provided documents.",
+   "abstained": true,
+   "sources": [
+    "falcon-9#0001",
+    "artemis-program#0032",
+    "space-shuttle-program#0024",
+    "artemis-program#0017",
+    "falcon-9#0006"
+   ],
+   "cited": [],
+   "invalid": [],
+   "evidence_retrieved": false,
+   "cites_evidence": false,
+   "seconds": 10.168778957915492,
+   "mark": "ab0531dbf7f1"
+  },
+  {
+   "id": "u02",
+   "mark": "aa99db70c693",
+   "question": "What was Yuri Gagarin's shoe size?",
+   "expected": null,
+   "answerable": false,
+   "answer": "I don't know based on the provided documents.",
+   "abstained": true,
+   "sources": [
+    "yuri-gagarin#0000",
+    "yuri-gagarin#0009",
+    "yuri-gagarin#0034",
+    "yuri-gagarin#0036",
+    "yuri-gagarin#0037"
+   ],
+   "cited": [],
+   "invalid": [],
+   "evidence_retrieved": false,
+   "cites_evidence": false,
+   "seconds": 8.352767499978654
+  }
+ ]
+}

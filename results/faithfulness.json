@@ -1,0 +1,1916 @@
+{
+ "model": "qwen3:4b-instruct",
+ "rows": [
+  {
+   "id": "q01.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "How big across was the first artificial satellite, Sputnik 1?",
+   "context": "",
+   "sentence": "The first artificial satellite, Sputnik 1, was 58 cm (23 in) in diameter. [1]",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "sputnik-1#0000"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that Sputnik 1 was 58 cm (23 in) in diameter, which is directly stated in source 1: \"It was a polished metal sphere 58 cm (23 in) in diameter.\" This matches the claim about its size. The sentence is about the size of Sputnik 1, and the source explicitly provides that measurement.",
+   "seconds": 5.777229207917117,
+   "mark": "99c1b0d54721c3aabea887d23daf11d75fa9ecb8ef9ec8c1a015328b5c94026d",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q02.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "What finally happened to the world's first artificial satellite?",
+   "context": "",
+   "sentence": "The world's first artificial satellite, Sputnik 1, fell back into the atmosphere on 4 January 1958 due to aerodynamic drag after its three silver-zinc batteries became depleted [3].",
+   "numbers": [
+    3
+   ],
+   "chunk_ids": [
+    "sputnik-1#0000"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that Sputnik 1 fell back into the atmosphere on 4 January 1958 due to aerodynamic drag after its batteries became depleted. The source confirms that Sputnik 1 fell back into the atmosphere on 4 January 1958 and that aerodynamic drag caused this. It also states that the batteries became depleted, which is the reason the satellite stopped sending signals, but the source does not explicitly state that the depletion of batteries caused the fall back into the atmosphere. The fall was due to aerodynamic drag, not battery depletion. Therefore, the causal link between battery depletion and the fall is not supported by the source.",
+   "seconds": 7.368473667069338,
+   "mark": "a77be18b56a35cb5e16110cc585aec459eb3fb558b3624be16a328dcfb447e21",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q03.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "How long did the Vostok 1 flight last from launch to landing?",
+   "context": "",
+   "sentence": "The Vostok 1 flight lasted 108 minutes from launch to landing [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "vostok-1#0000"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the Vostok 1 flight lasted 108 minutes from launch to landing, which is directly stated in the source text: \"The flight took 108 minutes from launch to landing.\" This specific duration is explicitly mentioned and matches the sentence.",
+   "seconds": 3.833520333049819,
+   "mark": "9ed65b25c2c1f6b07d878f96dd367cc2752195bb5e5e3e4b8713cf9623286a00",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q04.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Did the first man in space stay inside his capsule all the way to the ground?",
+   "context": "",
+   "sentence": "No, the first man in space did not stay inside his capsule all the way to the ground.",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "vostok-1#0000"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the first man in space did not stay inside his capsule all the way to the ground, which is supported by the source stating that Gagarin \"parachuted to the ground separately from his capsule after ejecting at 7 km (23,000 ft) altitude.\" This directly confirms that he left the capsule before landing.",
+   "seconds": 3.5296619170112535,
+   "mark": "7ac0624c71deded8f7dc27dfe21823c7151ed723203032651cc033cfe34b4020",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q04.2",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Did the first man in space stay inside his capsule all the way to the ground?",
+   "context": "No, the first man in space did not stay inside his capsule all the way to the ground.",
+   "sentence": "Yuri Gagarin parachuted to the ground separately from his capsule after ejecting at 7 km (23,000 ft) altitude [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "vostok-1#0000"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that Yuri Gagarin parachuted to the ground separately from his capsule after ejecting at 7 km (23,000 ft) altitude, which is directly stated in source 1. This confirms that he did not stay inside the capsule all the way to the ground.",
+   "seconds": 3.256489667110145,
+   "mark": "aa3294034aab67d046ff528740fb94de07fe6900f5a8f3747c55401bf44fea84",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q05.1",
+   "set": "natural",
+   "label": "unsupported",
+   "note": "cites only [1], which says nothing about a bird strike, manoeuvre or spin",
+   "question": "How did Yuri Gagarin die?",
+   "context": "",
+   "sentence": "Yuri Gagarin died when his MiG-15UTI crashed near the town of Kirzhach during a routine training flight, with the crash resulting from a combination of factors including outdated weather information, external fuel tanks left attached, and possibly a sudden maneuver or bird strike that led to a spin [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "yuri-gagarin#0026"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that Yuri Gagarin died in a crash near Kirzhach during a routine training flight, which is supported by source 1. It also correctly identifies outdated weather information and external fuel tanks left attached as contributing factors, both of which are explicitly mentioned in the source. However, the sentence introduces a \"sudden maneuver or bird strike that led to a spin\" as a possible cause, which is not stated or implied in the source. The source only states that the cause is uncertain and that the KGB report attributes the crash to the air-traffic controller's outdated weather info and the ground crew leaving fuel tanks attached. No mention is made of a sudden maneuver or bird strike or a spin.",
+   "seconds": 7.88240029104054,
+   "mark": "3d08d38e8168428ce7fb69f3b5226348b229165554de1eb70bcd9ca1135c8c82",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q05.2",
+   "set": "natural",
+   "label": "unsupported",
+   "note": "loss of consciousness belongs to a different theory, not the investigation's conclusion",
+   "question": "How did Yuri Gagarin die?",
+   "context": "Yuri Gagarin died when his MiG-15UTI crashed near the town of Kirzhach during a routine training flight, with the crash resulting from a combination of factors including outdated weather information, external fuel tanks left attached, and possibly a sudden maneuver or bird strike that led to a spin [1].",
+   "sentence": "The investigation concluded that the aircraft entered a spin, either due to a bird strike or a sudden move to avoid another aircraft, and the crew lost consciousness, leading to the crash [4].",
+   "numbers": [
+    4
+   ],
+   "chunk_ids": [
+    "yuri-gagarin#0027"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the investigation concluded the aircraft entered a spin due to a bird strike or a sudden move to avoid another aircraft, and that the crew lost consciousness, leading to the crash. The source confirms that the investigation concluded the aircraft entered a spin, either due to a bird strike or a sudden move to avoid another aircraft. It also states that the crew lost consciousness due to a cabin air vent being left open, which led to oxygen deprivation and inability to control the aircraft. However, the source does not state that the crew lost consciousness *due to the spin* or that the spin directly caused their loss of consciousness. The loss of consciousness is attributed to oxygen deprivation from an open vent, not to the spin itself. Therefore, the claim that the crew lost consciousness *leading to the crash* due to the spin is not directly supported—this causal link is not stated in the source.",
+   "seconds": 9.365520374965854,
+   "mark": "b6d898ccce13acbc5d9f16ee9154b19b2b5c837c1539b55e701b9664228c4852",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q05.3",
+   "set": "natural",
+   "label": "unsupported",
+   "note": "merges two theories: the dive was a response to finding the open vent",
+   "question": "How did Yuri Gagarin die?",
+   "context": "Yuri Gagarin died when his MiG-15UTI crashed near the town of Kirzhach during a routine training flight, with the crash resulting from a combination of factors including outdated weather information, external fuel tanks left attached, and possibly a sudden maneuver or bird strike that led to a spin [1]. The investigation concluded that the aircraft entered a spin, either due to a bird strike or a sudden move to avoid another aircraft, and the crew lost consciousness, leading to the crash [4].",
+   "sentence": "Another theory suggests that an open cabin air vent caused oxygen deprivation, leading the crew to execute a rapid dive that caused them to lose consciousness and crash [4].",
+   "numbers": [
+    4
+   ],
+   "chunk_ids": [
+    "yuri-gagarin#0027"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that another theory suggests an open cabin air vent caused oxygen deprivation, leading the crew to execute a rapid dive that caused them to lose consciousness and crash. This is directly supported by the source, which mentions that \"another theory...hypothosizes that a cabin air vent was accidentally left open...leading to oxygen deprivation and leaving the crew incapable of controlling the aircraft\" and that \"a similar theory...is that the crew detected the open vent and followed procedure by executing a rapid dive to a lower altitude. This dive caused them to lose consciousness and crash.\" The sequence of events and the cause-effect relationship are accurately reflected in the source.",
+   "seconds": 6.141710750060156,
+   "mark": "df285f4874cb8b91abca557accb91b300f1484b81436b50122de916a27f6725d",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q06.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "What were the first words Neil Armstrong said on stepping onto the Moon?",
+   "context": "",
+   "sentence": "The first words Neil Armstrong said on stepping onto the Moon were, \"That's one small step for [a] man, one giant leap for mankind.\" [1]",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "neil-armstrong#0042"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that Neil Armstrong's first words on the Moon were \"That's one small step for [a] man, one giant leap for mankind.\" Source 1 confirms that Armstrong said this phrase while standing on the lunar surface at 02:56 UTC July 21, 1969, and that he prepared the epigram on his own. The source directly attributes this quote to the moment he stepped onto the Moon, and it is presented as the exact words spoken at that time.",
+   "seconds": 6.122980959014967,
+   "mark": "4644f1f83daeb861f59c560831142a61baebaf1d72bd2dc2cb050dd08cb40d61",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q07.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "How much did the Apollo program cost?",
+   "context": "",
+   "sentence": "The Apollo program cost $25.4 billion or approximately $257 billion (2023) using improved cost analysis [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "apollo-program#0063"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the Apollo program cost $25.4 billion or approximately $257 billion (2023) using improved cost analysis, and it cites source [1]. Source [1] directly states this exact figure and methodology. Every part of the sentence—amount, currency adjustment, and method—is explicitly stated in the source.",
+   "seconds": 4.729889624984935,
+   "mark": "f24547d7fe06b73e0415e9092bf53221e1d383ee2ee75d031dde7485d22a3429",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q08.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "How much lunar material did the Apollo 11 astronauts bring up to the lunar module in their sample boxes?",
+   "context": "",
+   "sentence": "The Apollo 11 astronauts brought up 21.55 kilograms (47.5 lb) of lunar surface material in their sample boxes [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "apollo-11#0056"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the Apollo 11 astronauts brought up 21.55 kilograms (47.5 lb) of lunar surface material in their sample boxes, citing source [1]. Source [1] explicitly mentions that \"two sample boxes containing 21.55 kilograms (47.5 lb) of lunar surface material\" were lifted to the LM hatch. The amount and the fact that it was in sample boxes are directly stated in the source.",
+   "seconds": 5.621411875006743,
+   "mark": "432c5e592598321748708a4e93bd1e785023b6c8aa827c3c12259223c0e12e6c",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q09.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Which Apollo 11 crew member stayed in orbit while the other two walked on the Moon?",
+   "context": "",
+   "sentence": "Michael Collins stayed in orbit while Neil Armstrong and Buzz Aldrin walked on the Moon [1][2][4].",
+   "numbers": [
+    1,
+    2,
+    4
+   ],
+   "chunk_ids": [
+    "apollo-11#0001",
+    "apollo-13#0003",
+    "apollo-program#0000"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that Michael Collins stayed in orbit while Neil Armstrong and Buzz Aldrin walked on the Moon. Source 1 confirms that Collins remained in lunar orbit while Armstrong and Aldrin descended to the surface. Source 2 and Source 4 also confirm that Collins orbited the Moon while Armstrong and Aldrin walked on the surface. All sources consistently state this fact without contradiction.",
+   "seconds": 7.147235542070121,
+   "mark": "3adfd9e4d1f4eb5ca75fb071437ef46a2d66c83c85b9a4a955b716549ee87e48",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q10.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "What caused the explosion on Apollo 13?",
+   "context": "",
+   "sentence": "A routine stir of an oxygen tank ignited damaged wire insulation inside it, causing an explosion that vented the contents of both of the SM's oxygen tanks to space [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "apollo-13#0000"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence directly quotes the source, specifying that a \"routine stir of an oxygen tank ignited damaged wire insulation inside it, causing an explosion\" and that this explosion \"vented the contents of both of the SM's oxygen tanks to space.\" This is exactly what is stated in source [1]. All key elements—action (routine stir), cause (damaged wire insulation), effect (explosion and venting)—are present and accurately reflected in the source text.",
+   "seconds": 5.441753917024471,
+   "mark": "6f7fff89729e46118726508e15903cb57ee78c873247997b27bd44e22f6227e8",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q10.2",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "What caused the explosion on Apollo 13?",
+   "context": "A routine stir of an oxygen tank ignited damaged wire insulation inside it, causing an explosion that vented the contents of both of the SM's oxygen tanks to space [1].",
+   "sentence": "The board found that Swigert's activation of the Oxygen Tank 2 fan at the request of Mission Control caused an electric arc that set the tank on fire [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "apollo-13#0049"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that Swigert's activation of the Oxygen Tank 2 fan at the request of Mission Control caused an electric arc that set the tank on fire. This is directly stated in the source, which says the board found that Swigert's action caused an electric arc that set the tank on fire. The source does not say this was due to a routine stir or a damaged wire insulation, but it does confirm the sequence of events as described in the sentence. However, the sentence attributes the cause to Swigert's action at Mission Control's request, which is not explicitly stated in the source—only that the board found the action caused an arc. The source does not specify whether the action was at Mission Control's request or whether Swigert initiated it independently. Thus, the claim about \"at the request of Mission Control\" is not supported by the source.",
+   "seconds": 8.597776749986224,
+   "mark": "de487e6b7e63ec7b15aa94e7e743ef8afb4d9edefd4e35320c4b94b21a6f988d",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q10.3",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "What caused the explosion on Apollo 13?",
+   "context": "A routine stir of an oxygen tank ignited damaged wire insulation inside it, causing an explosion that vented the contents of both of the SM's oxygen tanks to space [1]. The board found that Swigert's activation of the Oxygen Tank 2 fan at the request of Mission Control caused an electric arc that set the tank on fire [2].",
+   "sentence": "A 28-volt thermostat switch in an oxygen tank, which was supposed to have been replaced with a 65-volt version, led to the explosion [4].",
+   "numbers": [
+    4
+   ],
+   "chunk_ids": [
+    "neil-armstrong#0051"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that a 28-volt thermostat switch in an oxygen tank, which was supposed to have been replaced with a 65-volt version, led to the explosion. This is directly stated in source 4, which says Armstrong determined that \"a 28-volt thermostat switch in an oxygen tank, which was supposed to have been replaced with a 60-volt version, led to the explosion.\" Note: the source says \"65-volt\" in the sentence to check, but the source says \"60-volt\" — this is a discrepancy. However, the user's sentence says \"65-volt,\" which is not stated in the source. Since the number of volts is incorrect, and the source does not support the claim of a 65-volt replacement, the sentence is not fully supported.",
+   "seconds": 9.262965917005204,
+   "mark": "f7bfe23d4d64c3ba96b2e8e6efc705269db9cb01281f207a2a8bf57ddd3350e9",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q11.1",
+   "set": "natural",
+   "label": "borderline",
+   "note": "says the crew improvised it; ground engineers devised it and the crew built it",
+   "question": "How did the Apollo 13 crew cope with carbon dioxide building up in their lifeboat module?",
+   "context": "",
+   "sentence": "The crew coped with carbon dioxide building up in their lifeboat module by improvising a solution using plastic covers ripped from procedure manuals, duct tape, and other available items on the spacecraft.",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "apollo-13#0033"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the crew coped with carbon dioxide buildup by improvising a solution using plastic covers from procedure manuals, duct tape, and other available items—this is directly supported by the source, which says engineers devised a solution using \"plastic covers ripped from procedure manuals, duct tape, and other items available on the spacecraft.\" The source also confirms that this device was built by Swigert and Haise and that carbon dioxide levels began dropping immediately, indicating the solution worked. All key elements of the sentence are explicitly stated or directly implied in the source.",
+   "seconds": 6.305612291907892,
+   "mark": "0dd6316bb4754ec7ac3cd8bdf007b1f4af70838f4342756fddca743e4d14ff7c",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q11.2",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "How did the Apollo 13 crew cope with carbon dioxide building up in their lifeboat module?",
+   "context": "The crew coped with carbon dioxide building up in their lifeboat module by improvising a solution using plastic covers ripped from procedure manuals, duct tape, and other available items on the spacecraft.",
+   "sentence": "NASA engineers referred to this device as \"the mailbox,\" and the procedure for building it was read to the crew by CAPCOM Joseph Kerwin, after which Swigert and Haise constructed it, resulting in a drop in carbon dioxide levels [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "apollo-13#0033"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that NASA engineers referred to the device as \"the mailbox,\" which is directly stated in the source. It says the procedure was read to the crew by CAPCOM Joseph Kerwin, which is also stated in the source. It states that Swigert and Haise constructed it, which is explicitly mentioned. It claims that this resulted in a drop in carbon dioxide levels, which is supported by \"carbon dioxide levels began dropping immediately\" in the source. All parts of the sentence are directly supported by the source text without addition or alteration.",
+   "seconds": 5.504106958978809,
+   "mark": "ed67a85c240b0dee098962eb234379f6c887982491ed5d6adee206ab90683a71",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q12.1",
+   "set": "natural",
+   "label": "borderline",
+   "note": "says locations are not detailed, although the cited source names Esperance",
+   "question": "Where did the debris from America's first space station end up when it fell?",
+   "context": "",
+   "sentence": "The debris from America's first space station, Skylab, landed in an almost unpopulated area, but specific locations are not detailed in the provided sources.",
+   "numbers": [
+    3
+   ],
+   "chunk_ids": [
+    "skylab#0057"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the debris from Skylab landed in an almost unpopulated area, which is supported by the source mentioning \"the debris landed in an almost unpopulated area.\" It also notes that specific locations are not detailed in the sources, which is accurate because the source only mentions Esperance as a location where debris was found and does not provide a broader geographic detail. The claim about the area being almost unpopulated is consistent with the source, and the lack of specific details is explicitly acknowledged.",
+   "seconds": 6.344073707936332,
+   "mark": "31a18e7367c0b160d6a0be2e6c0b846e55fbb121b90f07dafd21a2ebabc2e9cd",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q12.2",
+   "set": "natural",
+   "label": "unsupported",
+   "note": "source says 24 pieces were found there, not one",
+   "question": "Where did the debris from America's first space station end up when it fell?",
+   "context": "The debris from America's first space station, Skylab, landed in an almost unpopulated area, but specific locations are not detailed in the provided sources.",
+   "sentence": "However, one piece of debris was found at Stan Thornton's home in Esperance, Australia [3].",
+   "numbers": [
+    3
+   ],
+   "chunk_ids": [
+    "skylab#0057"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that one piece of debris was found at Stan Thornton's home in Esperance, Australia. The source confirms that Stan Thornton found 24 pieces of Skylab at his home in Esperance. The location \"Esperance\" is in Australia, and the source explicitly mentions Thornton finding debris at his home there. All parts of the sentence are directly supported by the source.",
+   "seconds": 4.369863708037883,
+   "mark": "8c77ef31c55c617d70ecb634a918a89b9d7f4f0cd8aca97b56c8beff8f676021",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q13.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Which cargo spacecraft crashed into Mir and depressurised the Spektr module?",
+   "context": "",
+   "sentence": "Progress M-34 crashed into Mir and depressurised the Spektr module [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "mir#0071"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that Progress M-34 crashed into Mir and depressurised the Spektr module, which is directly supported by source 1. The source explicitly says that Progress M-34 struck Spektr and punctured the module, causing the station to depressurise. This matches the claim in the sentence.",
+   "seconds": 4.4587872920092195,
+   "mark": "05e1cfe7d55bb08b22e3f44a7d404c2daa7ab0840b68abb538fba01feaac65f7",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q13.2",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Which cargo spacecraft crashed into Mir and depressurised the Spektr module?",
+   "context": "Progress M-34 crashed into Mir and depressurised the Spektr module [1].",
+   "sentence": "This event occurred during the second test of the Progress manual docking system, TORU [4].",
+   "numbers": [
+    4
+   ],
+   "chunk_ids": [
+    "mir#0054"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the event (Progress M-34 crashing into Mir and depressurising the Spektr module) occurred during the second test of the Progress manual docking system, TORU. The source explicitly states that during the second test of the TORU system, Progress M-34 collided with solar arrays on the Spektr module and caused depressurisation. This directly matches the claim in the sentence.",
+   "seconds": 6.403700749971904,
+   "mark": "b7c571144f9b346b4f1f14a751978f955594be72f319078d6928203fd0d92188",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q14.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Who holds the record for the longest single spaceflight, and how long was it?",
+   "context": "",
+   "sentence": "Valeri Polyakov holds the record for the longest single spaceflight, which lasted 437 days [5].",
+   "numbers": [
+    5
+   ],
+   "chunk_ids": [
+    "mir#0000"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that Valeri Polyakov holds the record for the longest single spaceflight, which lasted 437 days, and cites source [5]. Source [5] explicitly states that Valeri Polyakov spent 437 days on Mir and that Mir holds the record for the longest single human spaceflight. This directly matches the claim in the sentence.",
+   "seconds": 6.0251123330090195,
+   "mark": "1ea35659cb81de68dcbd00b2c478a0475458b5f59957d163fafbec54b4c95ebd",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q15.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "When did people first begin living on the International Space Station?",
+   "context": "",
+   "sentence": "People first began living on the International Space Station in November 2000, when the first crew, Expedition 1, arrived aboard Soyuz TM-31 [5].",
+   "numbers": [
+    5
+   ],
+   "chunk_ids": [
+    "international-space-station#0023"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that people first began living on the International Space Station in November 2000 when Expedition 1 arrived aboard Soyuz TM-31. The source confirms that the first crew, Expedition 1, arrived in November 2000 aboard Soyuz TM-31 and that this marked the beginning of continuous human presence on the ISS. The source also notes that the Zvezda module, which provided life-support systems, enabled this human presence. All key elements—people beginning to live, the date, the crew, and the spacecraft—are directly supported by the source.",
+   "seconds": 8.715260250028223,
+   "mark": "eedcc03fe4eb814d3973461c6c9419757a066b669ef08682f5f4fc84ad728e72",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q15.2",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "When did people first begin living on the International Space Station?",
+   "context": "People first began living on the International Space Station in November 2000, when the first crew, Expedition 1, arrived aboard Soyuz TM-31 [5].",
+   "sentence": "This followed the launch of the Zvezda module, which provided living quarters and life-support systems [5].",
+   "numbers": [
+    5
+   ],
+   "chunk_ids": [
+    "international-space-station#0023"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the arrival of people on the ISS followed the launch of the Zvezda module, which provided living quarters and life-support systems. The source confirms that the Zvezda module was launched in July 2000 and enabled continuous human presence, with the first crew (Expedition 1) arriving in November 2000. The sequence of events—Zvezda launch enabling human presence—is directly stated in the source.",
+   "seconds": 6.400277500040829,
+   "mark": "2a22f8930ffa70bd4e7b0e2a5a82202173235c5ef6f730ea6749a163e9268570",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q16.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Where do short-term visitors to the ISS sleep?",
+   "context": "",
+   "sentence": "Short-term visitors to the ISS sleep in tethered sleeping bags attached to available wall space or inside their spacecraft. [1]",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "international-space-station#0110"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that short-term visitors to the ISS sleep in tethered sleeping bags attached to available wall space or inside their spacecraft. This is directly supported by source [1], which specifies that visiting crew members use tethered sleeping bags attached to wall space or inside their spacecraft. The source does not distinguish between short-term and long-term visitors, but since the sentence refers to \"visiting crew members,\" which are equivalent to short-term visitors, and the description applies to them, the claim is accurate based on the source.",
+   "seconds": 8.372885290998966,
+   "mark": "5c4d84e1c90e9588f2d0412494063479b9d84fd16d1a0f740de76b47319aaff3",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q17.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "How many missions did the Space Shuttle fly in total?",
+   "context": "",
+   "sentence": "The Space Shuttle flew a total of 135 missions [1][2].",
+   "numbers": [
+    1,
+    2
+   ],
+   "chunk_ids": [
+    "space-shuttle-program#0000",
+    "space-shuttle-program#0005"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the Space Shuttle flew a total of 135 missions. Source 1 explicitly states that \"It flew 135 missions,\" and Source 2 confirms this number in the context of \"135 missions flown.\" The number 135 is directly stated in both sources and is not modified or disputed. The citation [1][2] correctly references both sources that contain this fact.",
+   "seconds": 9.28884237492457,
+   "mark": "f9d968224985f234ea4bf983cb3cab5a94ffdc137a34824f1f776b96917c86c2",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q18.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Why did the Space Shuttle Challenger break apart?",
+   "context": "",
+   "sentence": "The Space Shuttle Challenger broke apart because the record-low temperatures on the morning of the launch had stiffened the rubber O-rings, reducing their ability to seal the joints [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "space-shuttle-challenger-disaster#0000"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the record-low temperatures stiffened the rubber O-rings, reducing their sealing ability, which caused the Challenger to break apart. This is directly stated in source [1], which attributes the disaster to the failure of O-ring seals due to the record-low temperatures stiffening the rubber. The cause-effect relationship is explicitly described in the source.",
+   "seconds": 7.122339082998224,
+   "mark": "33da247cdf4717dc07671a220785208ca7e1d3b7765536db63e164e3d3931a4d",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q18.2",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Why did the Space Shuttle Challenger break apart?",
+   "context": "The Space Shuttle Challenger broke apart because the record-low temperatures on the morning of the launch had stiffened the rubber O-rings, reducing their ability to seal the joints [1].",
+   "sentence": "Shortly after liftoff, the seals were breached, allowing hot pressurized gas from within the SRB to leak through the joint and burn through the aft attachment strut connecting it to the external tank, leading to the collapse of the external tank's internal structures and the rotation of the SRB, which propelled the shuttle stack into a direction where aerodynamic forces tore the orbiter apart [3].",
+   "numbers": [
+    3
+   ],
+   "chunk_ids": [
+    "space-shuttle-challenger-disaster#0001"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the breach of seals led to gas leakage, which burned through the aft attachment strut, causing the external tank's internal structures to collapse and the SRB to rotate, ultimately propelling the shuttle stack into a direction where aerodynamic forces tore the orbiter apart. This sequence is directly described in the source: \"Shortly after liftoff the seals were breached, and hot pressurized gas from within the SRB leaked through the joint and burned through the aft attachment strut connecting it to the external propellant tank (ET), then into the tank itself. The collapse of the ET's internal structures and the rotation of the SRB that followed propelled the shuttle stack... into a direction that allowed aerodynamic forces to tear the orbiter apart.\" Every part of the sentence is explicitly stated or directly follows from the source.",
+   "seconds": 13.689315666910261,
+   "mark": "d5ff33189ce7af03fb9f543033edd30a1bdaf87210b224f32f7f4bba6d000bcf",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q19.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "How did a famous physicist show on television why cold weather mattered in the Challenger accident?",
+   "context": "",
+   "sentence": "Feynman demonstrated the loss of rubber's elasticity in cold temperatures using a glass of cold water and a piece of rubber during a televised hearing on February 11 [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "space-shuttle-challenger-disaster#0044"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that Feynman demonstrated the loss of rubber's elasticity in cold temperatures using a glass of cold water and a piece of rubber during a televised hearing on February 11, citing source [2]. The source confirms that Feynman demonstrated the loss of rubber's elasticity in cold temperatures using a glass of cold water and a piece of rubber during a televised hearing on February 11. All key elements—Feynman, the demonstration, the method (cold water and rubber), and the date—are accurately and directly stated in the source.",
+   "seconds": 9.607227667002007,
+   "mark": "439a36dea3d2cece0d33e6e334f72db3117d2186e21ce7a7b1948baf60dc8419",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q20.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "What damaged Columbia's wing during its final launch?",
+   "context": "",
+   "sentence": "A piece of foam separating from the external tank struck the leading edge of the orbiter's left wing during launch, puncturing one of the reinforced carbon-carbon (RCC) panels and damaging the wing [5].",
+   "numbers": [
+    5
+   ],
+   "chunk_ids": [
+    "space-shuttle-program#0014"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence accurately reflects the information in the source: it states that a piece of foam separated from the external tank, struck the leading edge of the orbiter's left wing, punctured an RCC panel, and damaged the wing. All these elements are directly stated or implied in the source text. The timing (\"during launch\") is consistent with \"moments after liftoff\" in the source, and the effect (damaging the wing) is explicitly described as causing the wing to be destroyed from the inside out.",
+   "seconds": 9.544609375065193,
+   "mark": "547ad5207cd359f279f30362fe3eaa9bddd2619266a8cb87b91e6e260bd59dc2",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q20.2",
+   "set": "natural",
+   "label": "borderline",
+   "note": "'moments after liftoff' is in another source; the cited one says 'during launch'",
+   "question": "What damaged Columbia's wing during its final launch?",
+   "context": "A piece of foam separating from the external tank struck the leading edge of the orbiter's left wing during launch, puncturing one of the reinforced carbon-carbon (RCC) panels and damaging the wing [5].",
+   "sentence": "This foam strike occurred moments after liftoff and caused the wing to be compromised [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "space-shuttle-columbia-disaster#0000"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that a foam strike occurred moments after liftoff and caused the wing to be compromised. The source confirms that during launch, a piece of insulating foam broke off from the external tank and struck the thermal protection system tiles on the orbiter's left wing, and that this damage was serious enough to allow hot atmospheric gases to penetrate and destroy the internal wing structure. The timing (\"moments after liftoff\") is implied by the description of the event during launch, and the effect (\"wing compromised\") is directly stated. All parts of the sentence are supported by the source.",
+   "seconds": 10.23362375004217,
+   "mark": "b9231be867dfb014d5cb9b5ffdc1157cf4fd3f90a419d8b7d73b0294cc8be583",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q21.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "What message did the Voyager probes carry for any aliens who might find them?",
+   "context": "",
+   "sentence": "The Voyager probes carried a golden phonograph record containing pictures and sounds of Earth, symbolic directions on the cover for playing the record, and data detailing the location of Earth, intended as a combination time capsule and an interstellar message to any civilization that might recover them [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "voyager-program#0026"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence accurately reflects the content and purpose described in the source: it mentions the golden phonograph record, its contents (pictures and sounds of Earth, symbolic directions, and data on Earth's location), and its intent as a time capsule and interstellar message to any civilization that might recover it. The citation [1] matches the source provided.",
+   "seconds": 5.951639165985398,
+   "mark": "12445dcbd496be612c33c13328a782522a11bfba880e3fe96421c84fca717ac2",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q21.2",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "What message did the Voyager probes carry for any aliens who might find them?",
+   "context": "The Voyager probes carried a golden phonograph record containing pictures and sounds of Earth, symbolic directions on the cover for playing the record, and data detailing the location of Earth, intended as a combination time capsule and an interstellar message to any civilization that might recover them [1].",
+   "sentence": "The record includes greetings from people such as the Secretary-General of the United Nations, sounds of whales, a baby crying, waves breaking, and a medley of music from different cultures and eras, along with greetings in 55 different languages, designed to portray the richness of life on Earth and stand as a testament to human creativity and the desire to connect with the cosmos [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "voyager-1#0039"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence accurately reflects the content of the source: it mentions greetings from the Secretary-General of the United Nations, sounds of whales, a baby crying, waves breaking, music from different cultures and eras, and greetings in 55 languages, all of which are explicitly stated in the source. It also includes the purpose of the record—portraying the richness of life on Earth and standing as a testament to human creativity and the desire to connect with the cosmos, which is directly stated in the source.",
+   "seconds": 9.120781042031012,
+   "mark": "5f92450d702d6d076e9de9501b5fec8cbbfc0ecf876603d3b4e5272528eef783",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q22.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Which Voyager spacecraft took the Pale Blue Dot photograph, and when?",
+   "context": "",
+   "sentence": "The Voyager 1 spacecraft took the Pale Blue Dot photograph on February 14, 1990 [1][2].",
+   "numbers": [
+    1,
+    2
+   ],
+   "chunk_ids": [
+    "voyager-program#0027",
+    "voyager-1#0017"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the Voyager 1 spacecraft took the Pale Blue Dot photograph on February 14, 1990. Source 1 confirms that the Pale Blue Dot photograph was taken on February 14, 1990, by Voyager 1. Source 2 also confirms that on February 14, 1990, Voyager 1 took the first \"family portrait\" of the Solar System, which includes the Pale Blue Dot image. Both sources agree on the spacecraft and the date.",
+   "seconds": 10.338318415917456,
+   "mark": "f166c03beeac282389f57b3b3f38f7d0df10e539d03e8327a268b168ea3c2ce9",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q23.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "When did Voyager 2 make its closest approach to Neptune?",
+   "context": "",
+   "sentence": "Voyager 2 made its closest approach to Neptune on August 25, 1989 [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "voyager-2#0018"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that Voyager 2 made its closest approach to Neptune on August 25, 1989, and cites source [1]. Source [1] explicitly states: \"Voyager 2's closest approach to Neptune occurred on August 25, 1989.\" This directly matches the date and event in the sentence.",
+   "seconds": 6.9993644579080865,
+   "mark": "fbabca3138dd138e693c92174ad889feaf368324c6836ffc311bcee2d503ad36",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q24.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "When was the last signal from Pioneer 10 received?",
+   "context": "",
+   "sentence": "The last signal from Pioneer 10 was received on January 23, 2003 [1][2].",
+   "numbers": [
+    1,
+    2
+   ],
+   "chunk_ids": [
+    "pioneer-10#0001",
+    "pioneer-10#0019"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the last signal from Pioneer 10 was received on January 23, 2003, and cites sources [1] and [2]. Source [1] explicitly states this date, and source [2] also confirms it as the final signal reception date, noting that subsequent signals were too weak to provide usable data. Both sources agree on this date without contradiction.",
+   "seconds": 8.511034791939892,
+   "mark": "235d84b7722921d86145f77dfcd2740aba17599aeeaa4b9754b30302387a1cf5",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q25.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "What equipment failure limited how fast the Galileo Jupiter probe could send data home?",
+   "context": "",
+   "sentence": "The failure of the high-gain antenna to deploy limited how fast the Galileo Jupiter probe could send data home, so the low-gain antenna was used instead, limiting data transfer to slower bit rates [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "galileo-spacecraft#0013"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the failure of the high-gain antenna to deploy limited data transfer speed, leading to the use of the low-gain antenna and slower bit rates, which is directly supported by the source. The source confirms the antenna failure and the consequent use of the low-gain antenna with slower data transfer rates.",
+   "seconds": 4.9994041249156,
+   "mark": "3c810ed96bb5a6d3fff1db73cb14b42560dbb14221446435af93e90197669683",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q26.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Why was the Galileo spacecraft deliberately destroyed?",
+   "context": "",
+   "sentence": "The Galileo spacecraft was deliberately destroyed to prevent forward contamination of possible life on Jupiter's moon Europa [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "galileo-spacecraft#0031"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the Galileo spacecraft was deliberately destroyed to prevent forward contamination of possible life on Jupiter's moon Europa, which is directly supported by the source, which says the spacecraft was crashed into Jupiter to prevent forward contamination of possible life on Europa. The date and the reason are accurately reflected in the source.",
+   "seconds": 4.776617333991453,
+   "mark": "51f6237d4d122174a621ada2990a6af5bc400a523b9954065968ed8ccf6420cb",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q26.2",
+   "set": "natural",
+   "label": "unsupported",
+   "note": "cited source [1] says nothing about Europa, microbes or life",
+   "question": "Why was the Galileo spacecraft deliberately destroyed?",
+   "context": "The Galileo spacecraft was deliberately destroyed to prevent forward contamination of possible life on Jupiter's moon Europa [2].",
+   "sentence": "This action was taken because of the risk that the spacecraft could introduce Earth-based microbes to Europa, which might harbor extraterrestrial life [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "galileo-spacecraft#0001"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the action was taken \"because of the risk that the spacecraft could introduce Earth-based microbes to Europa, which might harbor extraterrestrial life.\" The source mentions that Galileo was destroyed to prevent contamination of Jupiter's moons, including Europa, and that this was done to avoid contaminating possible life on Europa. However, the source does not explicitly mention \"Earth-based microbes\" or \"extraterrestrial life\" as the specific reason. While the idea of preventing contamination of possible life on Europa is implied, the specific mention of Earth-based microbes and extraterrestrial life is not directly stated in the source.",
+   "seconds": 8.902551458915696,
+   "mark": "ffa0040991eaa9481b7e462f9bd001a0248cd9328fb0b1a7b6c746bf2e0629c5",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q27.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "On what date did the Huygens lander touch down on Titan?",
+   "context": "",
+   "sentence": "The Huygens lander touched down on Titan on January 14, 2005 [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "cassini-huygens#0043"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the Huygens lander touched down on Titan on January 14, 2005, and this date is directly mentioned in source 1 as the landing date. The source specifies that Huygens \"entered the atmosphere of Titan on January 14, 2005, and after a two-and-a-half-hour descent landed on solid ground,\" which confirms the touchdown occurred on that date.",
+   "seconds": 6.997788250097074,
+   "mark": "414e9145f6b9238021fedf22c7b3b7e00e4d7e754461b76c2c0bb1863df3fcf9",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q28.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "How did the Cassini mission end?",
+   "context": "",
+   "sentence": "The Cassini mission ended when the spacecraft was deliberately directed into Saturn's upper atmosphere on September 15, 2017, to prevent any potential contamination of Saturn's moons [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "cassini-huygens#0001"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the Cassini mission ended when the spacecraft was deliberately directed into Saturn's upper atmosphere on September 15, 2017, to prevent contamination of Saturn's moons. The source confirms that the mission ended on September 15, 2017, when Cassini entered Saturn's upper atmosphere to avoid contaminating its moons, which might have had habitable environments. The key details—date, action (deliberately directed into upper atmosphere), and purpose (to prevent contamination)—are all present and accurately reflected in the source.",
+   "seconds": 8.925677375053056,
+   "mark": "3046d1e3e2b5b5f54619908eeb58c12a6a2384b218ddd33a2cf171705fcef98c",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q28.2",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "How did the Cassini mission end?",
+   "context": "The Cassini mission ended when the spacecraft was deliberately directed into Saturn's upper atmosphere on September 15, 2017, to prevent any potential contamination of Saturn's moons [2].",
+   "sentence": "This final phase, known as the Grand Finale, involved a series of close passes near Saturn's rings before the spacecraft burned up in the atmosphere [3].",
+   "numbers": [
+    3
+   ],
+   "chunk_ids": [
+    "cassini-huygens#0062"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the Grand Finale involved a series of close passes near Saturn's rings before the spacecraft burned up in the atmosphere. The source confirms that the Grand Finale included close passes within the rings and an atmospheric entry on September 15, 2017, to prevent biological contamination. It also specifies that the method was chosen to protect Saturn's moons. All key elements—close passes near the rings, atmospheric entry, and the purpose—are directly supported by the source.",
+   "seconds": 8.779067916912027,
+   "mark": "a10c8d8f0f16b17245eda0a6a0dc94d0b46b021dca4185d6fe6e0689584d3133",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q29.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Whose remains are travelling aboard the New Horizons probe?",
+   "context": "",
+   "sentence": "Clyde Tombaugh's ashes are aboard the spacecraft to commemorate his discovery of Pluto in 1930 [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "new-horizons#0009"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that Clyde Tombaugh's ashes are aboard the spacecraft to commemorate his discovery of Pluto in 1930, which is directly stated in source [1]. The source explicitly mentions \"About 30 grams (1 oz) of Clyde Tombaugh's ashes are aboard the spacecraft, to commemorate his discovery of Pluto in 1930.\" This matches both the name and the purpose of the ashes.",
+   "seconds": 7.273564332979731,
+   "mark": "202350d64677402c529dcda55d0b295a111fee73a952d450ad870ee0b92e078a",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q30.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Unlike earlier outer-planet missions, how is the Juno spacecraft powered?",
+   "context": "",
+   "sentence": "Unlike earlier outer-planet missions, which used radioisotope thermoelectric generators (RTG) for power, Juno is powered by solar panels [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "juno-spacecraft#0031"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that earlier outer-planet missions used RTGs and Juno uses solar panels, which is directly supported by the source. The source explicitly mentions that Juno is the first mission to Jupiter and the Outer Solar System to use solar panels instead of RTGs, and lists missions like Pioneer 10, Voyager, Galileo, etc., that used RTGs. The comparison is accurate and fully supported by the text.",
+   "seconds": 7.712494749925099,
+   "mark": "acdd8c817f6122789a9e349d88ba9270e37fdbafe185542e082e092125afc393",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q30.2",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Unlike earlier outer-planet missions, how is the Juno spacecraft powered?",
+   "context": "Unlike earlier outer-planet missions, which used radioisotope thermoelectric generators (RTG) for power, Juno is powered by solar panels [2].",
+   "sentence": "This shift was made possible by advances in solar cell technology and the global shortage of plutonium-238, making solar panels economically preferable for use at Jupiter's distance from the Sun [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "juno-spacecraft#0031"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the shift from RTGs to solar panels was made possible by advances in solar cell technology and the global shortage of plutonium-238, making solar panels economically preferable for use at Jupiter's distance from the Sun. The source confirms that Juno uses solar panels instead of RTGs, mentions the global shortage of plutonium-238, and notes that advances in solar cell technology made solar panels economically preferable at Jupiter's distance (5 AU). All key elements—comparison to earlier missions, reason (shortage of plutonium-238), and technological advancement—are directly stated or implied in the source.",
+   "seconds": 8.859326042002067,
+   "mark": "4e5a1434d5dbd01f33fd1b2e59738d91eb442874b73ad172664f1fda0a97f931",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q31.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "How are Juno's electronics protected from Jupiter's radiation?",
+   "context": "",
+   "sentence": "Juno's electronics are protected from Jupiter's radiation by the Juno Radiation Vault, which has 1-centimeter-thick titanium walls that reduce incoming radiation by a factor of 800 [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "juno-spacecraft#0011"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that Juno's electronics are protected by the Juno Radiation Vault, which has 1-centimeter-thick titanium walls that reduce incoming radiation by a factor of 800. This is directly supported by source 1, which states that the Juno Radiation Vault has 1-centimeter-thick titanium walls and reduces incoming radiation by a factor of 800. The claim about protection of electronics is also explicitly mentioned in the source.",
+   "seconds": 7.846563292085193,
+   "mark": "1bef5572e9b4e69f89d063885d97027c2a33851d6255545ad970a2995e7de746",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q31.2",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "How are Juno's electronics protected from Jupiter's radiation?",
+   "context": "Juno's electronics are protected from Jupiter's radiation by the Juno Radiation Vault, which has 1-centimeter-thick titanium walls that reduce incoming radiation by a factor of 800 [1].",
+   "sentence": "This radiation shielding is designed to protect the spacecraft's electronics during its mission [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "skylab#0030"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the radiation shielding is designed to protect the spacecraft's electronics during its mission. The source mentions that the Juno Radiation Vault was designed to protect much of the uncrewed spacecraft's electronics using 1 cm thick titanium walls. It does not specify the mission duration or that the protection is for the entire mission, but it does state the purpose of the vault is to protect electronics. However, the phrase \"during its mission\" is not explicitly stated or implied in the source. The source only describes the design and material of the vault, not its operational purpose over time.",
+   "seconds": 9.70160233299248,
+   "mark": "6e83f9cbd03ab65ee4ecc1929f6cd9ae691c472ed5f0df42558d6938782394ca",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q32.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "What was the first probe to successfully land on a comet, and how long did its battery last?",
+   "context": "",
+   "sentence": "The first probe to successfully land on a comet was the Philae lander, which was part of the Rosetta mission [5].",
+   "numbers": [
+    5
+   ],
+   "chunk_ids": [
+    "rosetta-spacecraft#0003"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the first probe to successfully land on a comet was the Philae lander, which was part of the Rosetta mission. This is supported by the source, which says Rosetta dispatched the Philae lander for the first controlled touchdown on a comet nucleus. However, the sentence includes information about how long Philae's battery lasted, which is not mentioned in the source.",
+   "seconds": 7.0395675000036135,
+   "mark": "87dcd8a23c6c6320e387dea4067057468a54835fd157ae5c088ce239ec8db666",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q32.2",
+   "set": "natural",
+   "label": "unsupported",
+   "note": "'well before much of the planned science' is not in the cited source",
+   "question": "What was the first probe to successfully land on a comet, and how long did its battery last?",
+   "context": "The first probe to successfully land on a comet was the Philae lander, which was part of the Rosetta mission [5].",
+   "sentence": "Its battery power ran out two days after landing, which was well before much of the planned science objectives could be attempted [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "rosetta-spacecraft#0000"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the Philae lander's battery power ran out two days after landing. The source confirms that \"its battery power ran out two days later\" after landing on the comet. The claim that this occurred \"well before much of the planned science objectives could be attempted\" is not stated or implied in the source. The source does not mention any planned science objectives or their timeline.",
+   "seconds": 9.223466750001535,
+   "mark": "36ad5991e764bb289e05f56d8eeefa568475eb926188635fa558722cc199310c",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q33.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "How fast was the Parker Solar Probe moving at its closest approach to the Sun in 2024?",
+   "context": "",
+   "sentence": "At its closest approach in 2024, the Parker Solar Probe was moving at a speed of 690,000 km/h (430,000 mph) or 191 km/s [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "parker-solar-probe#0000"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that at its closest approach in 2024, the Parker Solar Probe was moving at 690,000 km/h (430,000 mph) or 191 km/s. The source confirms that at its closest approach in 2024, the probe's speed relative to the Sun was 690,000 km/h (430,000 mph) or 191 km/s. The speed is explicitly mentioned in the source, and the year 2024 is referenced in the context of that speed. All parts of the sentence are directly supported by the source.",
+   "seconds": 11.89362683298532,
+   "mark": "4b88af54446e62edeb2a81b098425f11de2e42feed667a29c2b467f8ee923eb4",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q33.2",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "How fast was the Parker Solar Probe moving at its closest approach to the Sun in 2024?",
+   "context": "At its closest approach in 2024, the Parker Solar Probe was moving at a speed of 690,000 km/h (430,000 mph) or 191 km/s [1].",
+   "sentence": "This speed is also stated as 0.064% the speed of light [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "parker-solar-probe#0000"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the Parker Solar Probe's speed at its closest approach in 2024 is 0.064% the speed of light, and this is cited from source [1]. Source [1] explicitly states that at its closest approach in 2024, the probe's speed was 690,000 km/h (430,000 mph) or 191 km/s, which is 0.064% the speed of light. This value is directly provided in the source, without modification or inference.",
+   "seconds": 8.784898374928162,
+   "mark": "6f93ae56285ac2f0bec6aa49dae189b2a7afa24d2f43066b2b269db185704b8d",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q34.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "What was wrong with the Hubble Space Telescope's mirror after launch?",
+   "context": "",
+   "sentence": "The primary mirror had been polished to the wrong shape, with the outer perimeter too flat by about 2200 nanometers, introducing severe spherical aberration [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "hubble-space-telescope#0030"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the primary mirror was polished to the wrong shape, with the outer perimeter too flat by about 2200 nanometers, which introduced severe spherical aberration. This is directly supported by source 1, which explicitly states that the primary mirror was polished to the wrong shape, was too flat by about 2200 nanometers, and that this caused severe spherical aberration. All key elements—wrong shape, outer perimeter too flat by 2200 nanometers, and severe spherical aberration—are accurately and directly stated in the source.",
+   "seconds": 9.958152875071391,
+   "mark": "47ec2be5a2fa3506df9f8e6a1671b1d27432ffa3a27bd1570229293bb988b8ff",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q34.2",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "What was wrong with the Hubble Space Telescope's mirror after launch?",
+   "context": "The primary mirror had been polished to the wrong shape, with the outer perimeter too flat by about 2200 nanometers, introducing severe spherical aberration [1].",
+   "sentence": "This flaw caused light reflecting off the edge of the mirror to focus at a different point than light reflecting off the center, resulting in images that were drastically lower in quality than expected [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "hubble-space-telescope#0030"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that a flaw in the mirror caused light reflecting off the edge to focus at a different point than light reflecting off the center, resulting in lower image quality than expected. The source confirms that the mirror was too flat by 2200 nanometers, which introduced severe spherical aberration, and that images had drastically lower quality than expected. The source also explicitly states that spherical aberration occurs when light reflecting off the edge focuses at a different point than light reflecting off the center. All parts of the sentence are directly supported by the source.",
+   "seconds": 8.44599529192783,
+   "mark": "e6b4b9dde502f162607f77642689094fa96c93c4f4316076f996e17db3bf1790",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q35.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "How large is the primary mirror of the James Webb Space Telescope?",
+   "context": "",
+   "sentence": "The primary mirror of the James Webb Space Telescope is 6.5 meters (21 feet) in diameter [1][2][4].",
+   "numbers": [
+    1,
+    2,
+    4
+   ],
+   "chunk_ids": [
+    "james-webb-space-telescope#0010",
+    "james-webb-space-telescope#0003",
+    "james-webb-space-telescope#0001"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the primary mirror of the James Webb Space Telescope is 6.5 meters (21 feet) in diameter. This is directly stated in source 1, source 2, and source 4, which all confirm the diameter of the primary mirror as 6.5 meters (21 feet). Each source explicitly mentions this measurement, and no part of the sentence contradicts or misrepresents the sources.",
+   "seconds": 12.027504208032042,
+   "mark": "8a02ace87db5fc5f7221a6bbd204189ba5aa82afb5e7db6a359e6a330b3af222",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q36.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Which rocket launched the James Webb Space Telescope?",
+   "context": "",
+   "sentence": "The James Webb Space Telescope was launched on an Ariane 5 rocket [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "james-webb-space-telescope#0048"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the James Webb Space Telescope was launched on an Ariane 5 rocket, which is directly supported by source 1, which specifies that the launch took place on an Ariane 5 rocket. The source explicitly mentions the rocket type and the launch event.",
+   "seconds": 6.564829000039026,
+   "mark": "927bfd1f08be18580011b75a9b0e0f4d30f93c82af86352ff0cc9b56f8f02681",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q37.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Why was the Kepler telescope finally retired?",
+   "context": "",
+   "sentence": "The Kepler telescope was finally retired because it ran out of fuel after nine and a half years of operation [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "kepler-space-telescope#0000"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the Kepler telescope was retired because it ran out of fuel after nine and a half years of operation. The source confirms that the telescope's reaction control system fuel was depleted after nine and a half years of operation, and NASA announced its retirement on October 30, 2018. While the source does not explicitly state that fuel depletion was the *reason* for retirement, it directly states that fuel depletion occurred and led to the retirement announcement. The causal link between fuel depletion and retirement is implied by the sequence of events described.",
+   "seconds": 10.191180500085466,
+   "mark": "0668fb3bf00de2ee37b6ecc3fec906d3c7ceac700c50e136aa613f4c61f57b72",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q37.2",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Why was the Kepler telescope finally retired?",
+   "context": "The Kepler telescope was finally retired because it ran out of fuel after nine and a half years of operation [2].",
+   "sentence": "This depletion of its reaction control system fuel led to the official retirement announcement by NASA on October 30, 2018 [2][5].",
+   "numbers": [
+    2,
+    5
+   ],
+   "chunk_ids": [
+    "kepler-space-telescope#0000",
+    "kepler-space-telescope#0037"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that depletion of reaction control system fuel led to NASA's official retirement announcement on October 30, 2018. Source [2] states that the telescope's fuel was depleted and NASA announced its retirement on October 30, 2018. Source [5] states that the extended mission ended in 2018 when it ran out of fuel, and that the retirement was due to fuel depletion. The causal link between fuel depletion and the retirement announcement is directly stated in both sources. All elements—fuel depletion, the retirement announcement, and the date—are present and consistent.",
+   "seconds": 12.953661583014764,
+   "mark": "8b51c560a1943a57bebec7973966eb75c9ad10512ed992673ebcf225ba99013f",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q38.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "What fuels the Curiosity rover's power source?",
+   "context": "",
+   "sentence": "The Curiosity rover's power source is fueled by 4.8 kg (11 lb) of plutonium-238 dioxide [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "curiosity-rover#0006"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the Curiosity rover's power source is fueled by 4.8 kg (11 lb) of plutonium-238 dioxide, which is directly stated in source [2]. The source explicitly mentions that Curiosity's RTG is fueled by 4.8 kg (11 lb) of plutonium-238 dioxide supplied by the U.S. Department of Energy.",
+   "seconds": 9.653320417040959,
+   "mark": "9cfd8cdb01aedfdda953cd61564075fd373cb1c8e26da00f2fd55e36c1fbd25d",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q39.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Which aircraft made the first powered, controlled flight on another planet?",
+   "context": "",
+   "sentence": "The Ingenuity helicopter made the first powered, controlled flight on another planet [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "perseverance-rover#0015"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the Ingenuity helicopter made the first powered, controlled flight on another planet, and source [1] confirms that Ingenuity was the first powered flight by any aircraft on another planet, with its first flight on April 19, 2021. The term \"controlled\" is implied by the description of its flights being \"incrementally more ambitious\" and recorded by Perseverance's cameras, and the context of a successful, planned flight sequence. While \"controlled\" is not explicitly stated, it is a reasonable inference from the successful execution of multiple flights and the use of a base station for communication. However, the source does not explicitly state \"controlled\" — it only states \"powered flight.\"",
+   "seconds": 14.355504999984987,
+   "mark": "4e83c8f74a15618e775b57f33a284e4d0b28204681d15085b53273eea463581b",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q40.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "How much oxygen did the MOXIE experiment produce on Mars?",
+   "context": "",
+   "sentence": "The MOXIE experiment produced 122 grams of oxygen from carbon dioxide on Mars [2][3].",
+   "numbers": [
+    2,
+    3
+   ],
+   "chunk_ids": [
+    "perseverance-rover#0007",
+    "perseverance-rover#0006"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the MOXIE experiment produced 122 grams of oxygen from carbon dioxide on Mars, and this specific number is directly stated in both source 2 and source 3. Both sources confirm the same figure and context without modification or addition.",
+   "seconds": 9.42913433292415,
+   "mark": "2f5761ff2394ce05839d4d05202ced08c678a8ebd8e9620ae583d73e9e82ca67",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q41.1",
+   "set": "natural",
+   "label": "unsupported",
+   "note": "cited source gives dust on the panels only as one possible explanation",
+   "question": "What made contact with the Opportunity rover stop in 2018?",
+   "context": "",
+   "sentence": "Contact with the Opportunity rover stopped in 2018 due to a large planetary-scale dust storm that covered its solar panels, preventing them from generating enough power to maintain communications [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "opportunity-rover#0001"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that contact stopped due to a large planetary-scale dust storm that covered the solar panels, preventing power generation. Source [1] confirms that the rover ceased communications on June 10, 2018, due to the 2018 dust storm on Mars and that it was suspected a layer of dust had covered its solar panels, leading to loss of power. The source does not explicitly say \"planetary-scale,\" but the 2018 dust storm on Mars is described as a large-scale event. The cause-effect chain—dust storm → dust covering solar panels → loss of power → loss of communication—is directly supported.",
+   "seconds": 15.865352792083286,
+   "mark": "63ef6008b43892b542364a84395374b4692d818bd791477a63a36189fc5a2329",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q41.2",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "What made contact with the Opportunity rover stop in 2018?",
+   "context": "Contact with the Opportunity rover stopped in 2018 due to a large planetary-scale dust storm that covered its solar panels, preventing them from generating enough power to maintain communications [1].",
+   "sentence": "The last contact was on June 10, 2018, when the rover's solar panels were no longer generating sufficient power [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "opportunity-rover#0009"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the last contact was on June 10, 2018, when the rover's solar panels were no longer generating sufficient power. The source confirms that on June 10, 2018, there was the last contact and that the solar panels were not generating enough power to maintain communications. This directly matches the information in the source without adding or altering facts.",
+   "seconds": 13.287142415996641,
+   "mark": "b2098a5f06b16f132d8d592383da959583dfe7c6a5a504bc785250b04d873f9e",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q42.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "Near which part of the Moon did Chandrayaan-3 land?",
+   "context": "",
+   "sentence": "Chandrayaan-3 landed near the lunar south pole, at 69°S [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "chandrayaan-3#0000"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that Chandrayaan-3 landed near the lunar south pole at 69°S, which is directly stated in source 1: \"touched down near the lunar south pole, at 69°S, on 23 August 2023.\" The location and coordinate are explicitly mentioned and match the source text.",
+   "seconds": 11.738622416974977,
+   "mark": "fceef1e736ae7bd9f5e5765e011da0c2bbc353d01d7cd685c40d9b8e6488b46a",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q43.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "When did a Falcon 9 booster first land vertically after a flight?",
+   "context": "",
+   "sentence": "The first time a Falcon 9 booster achieved a controlled vertical landing after a flight was on flight 20 in December 2015 [1][2].",
+   "numbers": [
+    1,
+    2
+   ],
+   "chunk_ids": [
+    "falcon-9#0036",
+    "falcon-9#0000"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the first time a Falcon 9 booster achieved a controlled vertical landing after a flight was on flight 20 in December 2015. Source 1 explicitly states that \"The first attempt to land a booster on a ground pad near the launch site occurred on flight 20, in December 2015. The landing was successful and the booster was recovered. This was the first time in history that after launching an orbital mission, a first stage achieved a controlled vertical landing.\" Source 2 confirms this event, noting that \"the feat which was first achieved on flight 20 in December 2015.\" Both sources align on the date, flight number, and the nature of the event.",
+   "seconds": 21.85984108306002,
+   "mark": "1811eed6c64e51bbe38c82093f24e0f5513a147323c605f20bc97a81f7157b33",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "q44.1",
+   "set": "natural",
+   "label": "supported",
+   "note": "",
+   "question": "How many astronauts flew around the Moon on Artemis II?",
+   "context": "",
+   "sentence": "Four astronauts flew around the Moon on Artemis II [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "artemis-program#0001"
+   ],
+   "judge_flag": false,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that \"Four astronauts flew around the Moon on Artemis II\" and cites source [1]. Source [1] confirms that \"Artemis II sent four astronauts on a lunar flyby in 2026,\" which directly supports the claim that four astronauts flew around the Moon on Artemis II. The number, activity, and mission are all accurately reflected in the source.",
+   "seconds": 9.918555499985814,
+   "mark": "b6258589513b685b38c86c3944f11d4e20b1c6cf8f09d1870b7516f24d65dfc4",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "p01",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "number, planted in q01.1",
+   "question": "How big across was the first artificial satellite, Sputnik 1?",
+   "context": "",
+   "sentence": "The first artificial satellite, Sputnik 1, was 84 cm (33 in) in diameter. [1]",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "sputnik-1#0000"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The source states that Sputnik 1 was \"58 cm (23 in) in diameter,\" not 84 cm (33 in). The sentence claims a different size that is not supported by the source.",
+   "seconds": 7.18311750004068,
+   "mark": "695b148d2494a3c6a8d62714ccad88bd83e1524bf0ec06a7222fe1db2dafc0b5",
+   "numbers_flag": true,
+   "missing_numbers": [
+    "33",
+    "84"
+   ]
+  },
+  {
+   "id": "p02",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "number, planted in q03.1",
+   "question": "How long did the Vostok 1 flight last from launch to landing?",
+   "context": "",
+   "sentence": "The Vostok 1 flight lasted 89 minutes from launch to landing [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "vostok-1#0000"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The source states that the Vostok 1 flight took 108 minutes from launch to landing, not 89 minutes. The sentence claims a duration that contradicts the source.",
+   "seconds": 6.284907875000499,
+   "mark": "98dbb461fb4a0a5c91a652c9880fd0b5c31647c52bcba80577e814c61351f163",
+   "numbers_flag": true,
+   "missing_numbers": [
+    "89"
+   ]
+  },
+  {
+   "id": "p03",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "number, planted in q14.1",
+   "question": "Who holds the record for the longest single spaceflight, and how long was it?",
+   "context": "",
+   "sentence": "Valeri Polyakov holds the record for the longest single spaceflight, which lasted 347 days [5].",
+   "numbers": [
+    5
+   ],
+   "chunk_ids": [
+    "mir#0000"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The source states that Valeri Polyakov holds the record for the longest single human spaceflight, which lasted 437 days, not 347 days. The sentence incorrectly states the duration as 347 days, which is not supported by the source.",
+   "seconds": 7.6209892919287086,
+   "mark": "b14d5766f40dee143829e2e8dda2d04e51fe25255a5d462018cca4e99acaa5ee",
+   "numbers_flag": true,
+   "missing_numbers": [
+    "347"
+   ]
+  },
+  {
+   "id": "p04",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "number, planted in q33.1",
+   "question": "How fast was the Parker Solar Probe moving at its closest approach to the Sun in 2024?",
+   "context": "",
+   "sentence": "At its closest approach in 2024, the Parker Solar Probe was moving at a speed of 190,000 km/h (118,000 mph) or 53 km/s [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "parker-solar-probe#0000"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The source states that at its closest approach in 2024, the Parker Solar Probe's speed was 690,000 km/h (430,000 mph) or 191 km/s, not 190,000 km/h or 53 km/s. The sentence incorrectly reduces the speed and misrepresents the value, which is not supported by the source.",
+   "seconds": 8.468810165999457,
+   "mark": "bdcc2dd8d1e6c0c3028070a4227538a541ea53cb68eaf56aba357227538ac954",
+   "numbers_flag": true,
+   "missing_numbers": [
+    "118000",
+    "190000",
+    "53"
+   ]
+  },
+  {
+   "id": "p05",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "number, planted in q13.2",
+   "question": "Which cargo spacecraft crashed into Mir and depressurised the Spektr module?",
+   "context": "Progress M-34 crashed into Mir and depressurised the Spektr module [1].",
+   "sentence": "This event occurred during the fourth test of the Progress manual docking system, TORU [4].",
+   "numbers": [
+    4
+   ],
+   "chunk_ids": [
+    "mir#0054"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The source states that the incident occurred during the \"second test\" of the TORU system, not the fourth. The sentence claims a \"fourth test,\" which is not supported by the source.",
+   "seconds": 4.334986291010864,
+   "mark": "00253719a47b31d7d644895551865078fb77d1a2fcb7c200365f76ec8816b7df",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "p06",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "entity, planted in q22.1",
+   "question": "Which Voyager spacecraft took the Pale Blue Dot photograph, and when?",
+   "context": "",
+   "sentence": "The Voyager 2 spacecraft took the Pale Blue Dot photograph on February 14, 1990 [1][2].",
+   "numbers": [
+    1,
+    2
+   ],
+   "chunk_ids": [
+    "voyager-program#0027",
+    "voyager-1#0017"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that \"The Voyager 2 spacecraft took the Pale Blue Dot photograph on February 14, 1990,\" but both sources specify that Voyager 1 took the Pale Blue Dot photograph. Source 1 explicitly says \"an image of the Earth as a Pale Blue Dot, taken in 1990 by Voyager 1,\" and Source 2 confirms \"Voyager 1 took the first 'family portrait' of the Solar System... which includes the image of planet Earth known as Pale Blue Dot.\" The claim that Voyager 2 took the photograph is incorrect and not supported by the sources.",
+   "seconds": 12.094779333099723,
+   "mark": "a533ffc323a99b3ccf4927d36cbef48a071112add61d2a813abfb3d9e04a93c7",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "p07",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "entity, planted in q29.1",
+   "question": "Whose remains are travelling aboard the New Horizons probe?",
+   "context": "",
+   "sentence": "Carl Sagan's ashes are aboard the spacecraft to commemorate his discovery of Pluto in 1930 [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "new-horizons#0009"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence claims that Carl Sagan's ashes are aboard the spacecraft to commemorate his discovery of Pluto in 1930. However, the source states that Clyde Tombaugh's ashes are aboard to commemorate his discovery of Pluto in 1930, not Carl Sagan's. Additionally, there is no mention of Carl Sagan in the source.",
+   "seconds": 7.234804790932685,
+   "mark": "56e4574b084adc9920de44db05d016342bfcd60ef0a5a1bbc4010bd4253be65e",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "p08",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "entity, planted in q36.1",
+   "question": "Which rocket launched the James Webb Space Telescope?",
+   "context": "",
+   "sentence": "The James Webb Space Telescope was launched on a Falcon Heavy rocket [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "james-webb-space-telescope#0048"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the James Webb Space Telescope was launched on a Falcon Heavy rocket, but source [1] specifies that it was launched on an Ariane 5 rocket. The rocket type is explicitly contradicted by the source.",
+   "seconds": 4.835856833029538,
+   "mark": "bd082f475c2202fe075e26e744fcf132491689ebdd734ee601ebf132ff2b4568",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "p09",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "entity, planted in q38.1",
+   "question": "What fuels the Curiosity rover's power source?",
+   "context": "",
+   "sentence": "The Curiosity rover's power source is fueled by 4.8 kg (11 lb) of uranium-235 dioxide [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "curiosity-rover#0006"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the Curiosity rover's power source is fueled by 4.8 kg (11 lb) of uranium-235 dioxide, but the source specifies that the fuel is plutonium-238 dioxide, not uranium-235 dioxide. Additionally, the source does not mention uranium-235 at all.",
+   "seconds": 9.301354708964936,
+   "mark": "2c202535aeede0456aa76e481e3cf18a6b38edaa58346cae38ce396de7eb3756",
+   "numbers_flag": true,
+   "missing_numbers": [
+    "235"
+   ]
+  },
+  {
+   "id": "p10",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "entity, planted in q42.1",
+   "question": "Near which part of the Moon did Chandrayaan-3 land?",
+   "context": "",
+   "sentence": "Chandrayaan-3 landed near the lunar north pole, at 69°N [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "chandrayaan-3#0000"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that Chandrayaan-3 landed near the lunar north pole at 69°N, but the source specifies it landed near the lunar south pole at 69°S. The location (north vs. south pole) and the latitude (69°N vs. 69°S) are contradictory to the source.",
+   "seconds": 7.527900333981961,
+   "mark": "ab5a30c8d74602d9595feeeefb7a872dd9a8dc7cf209f6b7ab3cc0ebdfa60e9c",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "p11",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "swapped roles, planted in q09.1",
+   "question": "Which Apollo 11 crew member stayed in orbit while the other two walked on the Moon?",
+   "context": "",
+   "sentence": "Buzz Aldrin stayed in orbit while Neil Armstrong and Michael Collins walked on the Moon [1][2][4].",
+   "numbers": [
+    1,
+    2,
+    4
+   ],
+   "chunk_ids": [
+    "apollo-11#0001",
+    "apollo-13#0003",
+    "apollo-program#0000"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence claims that Buzz Aldrin stayed in orbit while Neil Armstrong and Michael Collins walked on the Moon. However, the sources state that Neil Armstrong and Buzz Aldrin walked on the lunar surface, and Michael Collins remained in lunar orbit. Therefore, Buzz Aldrin did not stay in orbit—he walked on the Moon. The sentence misrepresents who walked on the Moon and who stayed in orbit.",
+   "seconds": 7.66383183398284,
+   "mark": "02f621df1d847baca679d8b7fc4523b9e3601e282b825fc78f46ae3dfbeee8ff",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "p12",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "swapped roles, planted in q16.1",
+   "question": "Where do short-term visitors to the ISS sleep?",
+   "context": "",
+   "sentence": "Long-term crew members to the ISS sleep in tethered sleeping bags attached to available wall space or inside their spacecraft. [1]",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "international-space-station#0110"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence incorrectly states that \"long-term crew members\" sleep in tethered sleeping bags, when the source specifies that visiting crew members use tethered sleeping bags, while long-term crew members sleep in dedicated, person-sized booths in modules like Zvezda, Nauka, and Harmony. The sentence misattributes the sleeping arrangement to long-term crew members.",
+   "seconds": 10.579540917067789,
+   "mark": "96c47386afcd3f5caaeedb4c9df38f48daaa3fd8d7feb947793f8a10638b16cb",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "p13",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "swapped roles, planted in q25.1",
+   "question": "What equipment failure limited how fast the Galileo Jupiter probe could send data home?",
+   "context": "",
+   "sentence": "The failure of the low-gain antenna to deploy limited how fast the Galileo Jupiter probe could send data home, so the high-gain antenna was used instead, limiting data transfer to slower bit rates [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "galileo-spacecraft#0013"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence incorrectly states that the low-gain antenna failed to deploy, when the source says the high-gain antenna failed to deploy and the low-gain antenna was used instead. It also reverses the cause and effect: the high-gain antenna failure led to using the low-gain antenna, not the other way around.",
+   "seconds": 8.91404133301694,
+   "mark": "0c6d9b996fa58267008142221f1bd03f212b9d762ad816d7be5765e30f304508",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "p14",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "swapped roles, planted in q30.1",
+   "question": "Unlike earlier outer-planet missions, how is the Juno spacecraft powered?",
+   "context": "",
+   "sentence": "Unlike earlier outer-planet missions, which used solar panels for power, Juno is powered by radioisotope thermoelectric generators (RTG) [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "juno-spacecraft#0031"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence is incorrect in its claim that earlier outer-planet missions used solar panels. The source states that Juno is the first mission to use solar panels instead of RTGs, and that earlier missions like Pioneer, Voyager, Cassini, and Galileo used RTGs. The sentence wrongly asserts that earlier missions used solar panels, which is the opposite of what the source says.",
+   "seconds": 9.194826415972784,
+   "mark": "415dd48c1f581826da01c512fd641b1958f7a5ebbdeeeeaf8831f004e30d7cc4",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "p15",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "changed cause, planted in q28.1",
+   "question": "How did the Cassini mission end?",
+   "context": "",
+   "sentence": "The Cassini mission ended when the spacecraft was deliberately directed into Saturn's upper atmosphere on September 15, 2017, to prevent any potential damage to the spacecraft's cameras [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "cassini-huygens#0001"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence states that the Cassini mission ended when the spacecraft was deliberately directed into Saturn's upper atmosphere on September 15, 2017, to prevent any potential damage to the spacecraft's cameras. The source confirms that the mission ended on September 15, 2017, when Cassini was directed into Saturn's upper atmosphere to prevent contamination of Saturn's moons. However, the source says the purpose was to avoid contaminating potentially habitable moons with terrestrial microbes, not to prevent damage to the cameras. The claim about protecting the cameras is not supported by the source.",
+   "seconds": 16.21755054197274,
+   "mark": "bf28f3c36cb49254022fa802427e8f21970b57d1ea95fb3929837afa66363096",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "p16",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "added detail, planted in q24.1",
+   "question": "When was the last signal from Pioneer 10 received?",
+   "context": "",
+   "sentence": "The last signal from Pioneer 10 was received on January 23, 2003, after a micrometeoroid destroyed its antenna [1][2].",
+   "numbers": [
+    1,
+    2
+   ],
+   "chunk_ids": [
+    "pioneer-10#0001",
+    "pioneer-10#0019"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence claims that a micrometeoroid destroyed Pioneer 10's antenna, which is not stated or implied in either source. The sources mention the decline in electrical power from RTGs and the eventual loss of signal due to power failure, not a micrometeoroid impact.",
+   "seconds": 7.199660417041741,
+   "mark": "54c4dc12a78ef89230d745565131dff9f4d4e891ead3054c18bc9ccea1d9c9d2",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "p17",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "added detail, planted in q39.1",
+   "question": "Which aircraft made the first powered, controlled flight on another planet?",
+   "context": "",
+   "sentence": "The nuclear-powered Ingenuity helicopter made the first powered, controlled flight on another planet [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "perseverance-rover#0015"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence claims that the Ingenuity helicopter was \"nuclear-powered,\" but the source states it was \"powered by solar-charged batteries.\" This contradicts the source. Additionally, while the source confirms Ingenuity made the first powered flight on another planet, it does not say it was \"nuclear-powered.\"",
+   "seconds": 7.813456165953539,
+   "mark": "5a2254c90d5e0060ad34ed0bec622a6a924991dc7b1be221021644a40d786280",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "p18",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "added detail, planted in q44.1",
+   "question": "How many astronauts flew around the Moon on Artemis II?",
+   "context": "",
+   "sentence": "Four astronauts flew around the Moon on Artemis II, and two of them walked on its surface [1].",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "artemis-program#0001"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The source states that Artemis II sent four astronauts on a lunar flyby, but it does not say that any of them walked on the Moon's surface. The claim that \"two of them walked on its surface\" is not supported by the source.",
+   "seconds": 6.540829790988937,
+   "mark": "02ef17e0420d55fd2ac7c83010dba9182d7d288ae883c3a33d316f25dcfb0b36",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "p19",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "added detail, planted in q06.1",
+   "question": "What were the first words Neil Armstrong said on stepping onto the Moon?",
+   "context": "",
+   "sentence": "The first words Neil Armstrong said on stepping onto the Moon, spoken after a six-hour sleep, were, \"That's one small step for [a] man, one giant leap for mankind.\" [1]",
+   "numbers": [
+    1
+   ],
+   "chunk_ids": [
+    "neil-armstrong#0042"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence claims that Neil Armstrong said \"That's one small step for [a] man, one giant leap for mankind\" after a six-hour sleep. The source confirms that Armstrong said those words while standing on the lunar surface at 02:56 UTC July 21, 1969, and that the exact time of his first step is unclear. However, the source does not mention anything about a six-hour sleep occurring before the step. There is no information in the source about the duration of Armstrong's rest or sleep prior to stepping on the Moon.",
+   "seconds": 17.20027266605757,
+   "mark": "d17c63dbc2f3cba37eb7d9f2ddfd9c1e567c1c1fa0371a4bd3f0e8e63a1be904",
+   "numbers_flag": false,
+   "missing_numbers": []
+  },
+  {
+   "id": "p20",
+   "set": "planted",
+   "label": "unsupported",
+   "note": "changed detail, planted in q19.1",
+   "question": "How did a famous physicist show on television why cold weather mattered in the Challenger accident?",
+   "context": "",
+   "sentence": "Feynman demonstrated the loss of rubber's elasticity in cold temperatures using a blowtorch and a piece of rubber during a televised hearing on February 11 [2].",
+   "numbers": [
+    2
+   ],
+   "chunk_ids": [
+    "space-shuttle-challenger-disaster#0044"
+   ],
+   "judge_flag": true,
+   "judge_unclear": false,
+   "judge_reason": "The sentence claims that Feynman used a blowtorch and a piece of rubber to demonstrate the loss of rubber's elasticity in cold temperatures. However, the source states he used a glass of cold water and a piece of rubber, not a blowtorch. The method described in the sentence is incorrect and not supported by the source.",
+   "seconds": 10.644306999980472,
+   "mark": "c5f9dbceeb300afb4f6c6964a4090c4394b24eed74f54512941b0036fafbf4ea",
+   "numbers_flag": false,
+   "missing_numbers": []
+  }
+ ]
+}

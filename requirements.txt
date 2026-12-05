@@ -1,0 +1,11 @@
+# Minimum versions. requirements-lock.txt records the exact set the results were measured with.
+sentence-transformers>=3.0   # embeddings and reranker; pulls in PyTorch
+chromadb>=1.0                # vector store
+rank-bm25>=0.2               # keyword search
+python-dotenv>=1.0           # reads .env
+pytest>=8
+streamlit>=1.50              # web page (app.py); the command line works without it
+
+# Optional, paid generation providers (the default, Ollama, needs no Python package):
+# anthropic
+# openai
