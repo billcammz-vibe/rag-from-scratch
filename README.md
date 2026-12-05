@@ -10,8 +10,8 @@ Everything runs locally and free by default.
 
 - Hybrid search plus reranking raised nDCG@10 from 0.687 to 0.757 on 44 labelled questions.
 - The system declined all 10 questions the articles cannot answer.
-- A faithfulness check found sentences with real citations that their sources do not support,
-  and was itself measured: its judge caught 4 of 7 of them.
+- Checking answers sentence by sentence found 7 of 65 that their cited sources do not support.
+  An automatic LLM judge, measured against those labels, caught 4 of the 7.
 
 ## What it looks like
 
