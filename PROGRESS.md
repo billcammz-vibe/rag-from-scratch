@@ -163,3 +163,4 @@ Perseverance (rover), Opportunity (rover), Chandrayaan-3, Artemis program, Falco
 - Private GitHub repository `rag-from-scratch` created 2026-12-05. Not deployed anywhere.
 - The user chose to show the work through the repository rather than host it; screenshots
   added in `docs/`. Making it public awaits the user's confirmation
+- MIT license added (code only). Commit history rewritten to use the GitHub noreply address

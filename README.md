@@ -247,6 +247,11 @@ tests/           pytest suite
 PROGRESS.md      stage-by-stage log of decisions and results
 ```
 
+## License
+
+The code is released under the [MIT License](LICENSE). The article text is not covered by it;
+see below.
+
 ## Data
 
 Article text is from English Wikipedia, licensed
