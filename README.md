@@ -1,260 +1,133 @@
-# RAG from scratch
+# RAG from Scratch
 
-A small Retrieval-Augmented Generation system over 32 Wikipedia articles on space
-exploration, built in stages to learn how each part works and to **measure** whether it helps.
-No RAG framework: chunking, rank fusion, metrics and the prompt are plain Python.
+A question-answering app over 32 Wikipedia articles about space, built without a RAG framework, for developers who want to see how each part works and whether it helps.
 
-Everything runs locally and free by default.
-
-**Highlights**
-
-- Hybrid search plus reranking raised nDCG@10 from 0.687 to 0.757 on 44 labelled questions.
-- The system declined all 10 questions the articles cannot answer.
-- Checking answers sentence by sentence found 7 of 65 that their cited sources do not support.
-  An automatic LLM judge, measured against those labels, caught 4 of the 7.
-
-## What it looks like
-
-| An answer with its cited source | A question the articles cannot answer |
+| A cited answer | A question the articles can't answer |
 |---|---|
-| ![A cited answer about the Challenger accident, with source 1 opened below it](docs/ui-answer.png) | ![The page replying that it does not know, above the five sources it searched](docs/ui-no-answer.png) |
+| ![An answer about the Challenger accident, with its first cited source open below it](docs/ui-answer.png) | ![The app saying it does not know, above the sources it searched](docs/ui-no-answer.png) |
 
-These are real runs of the local web page.
+These are real runs on my computer. There is no hosted demo.
+
+## The problem
+
+Language models can give confident answers that are wrong. Retrieval-augmented generation (RAG) gives the model source text to answer from, but it can still pick the wrong text or misread the right text. This project builds each step in plain Python and measures both kinds of mistake.
 
 ## How it works
 
 ```mermaid
-flowchart TD
-    subgraph prep["Preparation (run once)"]
-        A["32 articles<br/>data/raw"] --> B["Clean and chunk<br/>1,715 chunks"]
-        B --> C["Embed<br/>bge-small-en-v1.5"]
-        C --> D[("ChromaDB<br/>index/")]
-    end
-    subgraph query["Each question"]
-        Q["Question"] --> E["Dense search<br/>top 50"]
-        Q --> F["BM25 keyword search<br/>top 50"]
-        E --> G["Reciprocal rank fusion<br/>keep 20"]
-        F --> G
-        G --> H["Cross-encoder rerank<br/>keep 5"]
-        H --> I["LLM with numbered sources<br/>qwen3:4b-instruct"]
-        I --> J["Answer with citations,<br/>or I don't know"]
-    end
-    D --> E
-    B --> F
+flowchart LR
+    Q[Question] --> D[Search by meaning]
+    Q --> K[Search by keyword]
+    D --> M[Merge, keep 20]
+    K --> M
+    M --> R[Rerank, keep 5]
+    R --> L[Local language model]
+    L --> A["Cited answer, or I don't know"]
 ```
 
-| Part | Choice | Code |
-|---|---|---|
-| Chunking | Whole sentences, up to 200 words, up to 40 overlapping, never across sections | `src/rag/chunking.py` |
-| Embeddings | `BAAI/bge-small-en-v1.5`, 384 dimensions | `src/rag/embeddings.py` |
-| Vector store | ChromaDB, cosine distance | `src/rag/store.py` |
-| Keyword search | BM25 (`rank-bm25`) | `src/rag/bm25.py` |
-| Fusion | Reciprocal rank fusion, k = 60 | `src/rag/hybrid.py` |
-| Reranker | `cross-encoder/ms-marco-MiniLM-L-6-v2` | `src/rag/rerank.py` |
-| Generation | Ollama by default; Claude or OpenAI optional | `src/rag/generate.py`, `src/rag/llm.py` |
-| Evaluation | Recall@k, hit@k, MRR, nDCG@10, bootstrap intervals | `src/rag/evaluation/` |
+Before the first question, the articles are split into 1,715 passages and indexed.
 
-## Setup
+## Results
 
-Needs Python 3.11 or newer. Developed on an Apple silicon Mac with Python 3.13.
+Checked on 2026-12-22 in a fresh install. All 70 tests pass, with no language model needed:
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt      # large: includes PyTorch
-pip install -e .
-
-python -m rag.cli ingest             # chunk the articles
-python -m rag.cli index              # embed them (downloads the embedding model once)
 pytest
 ```
 
-For the exact package versions behind the results below, install
-`requirements-lock.txt` instead of `requirements.txt`.
+**Finding the right passage**, on 44 questions. Higher is better, and 1.0 is perfect.
 
-For answer generation, install [Ollama](https://ollama.com) and fetch the model (2.5 GB):
+| Method | Correct passage ranked first | Ranking quality (nDCG@10) |
+|---|---|---|
+| Meaning only (baseline) | 0.773 | 0.687 |
+| Keyword only | 0.568 | 0.611 |
+| Both, merged | 0.727 | 0.717 |
+| Meaning, then rerank | 0.795 | 0.740 |
+| **Both, then rerank** | **0.818** | **0.754 to 0.757** |
 
-```bash
-brew install ollama                  # macOS with Homebrew
-ollama serve                         # leave running in its own terminal
-ollama pull qwen3:4b-instruct        # in a second terminal
-```
-
-The reranker model downloads the first time you use a reranking method.
-
-## Usage
-
-```bash
-python -m rag.cli ask "Why did the Space Shuttle Challenger break apart?"
-python -m rag.cli ask "How tall was Yuri Gagarin?" --show-context   # see what the model read
-python -m rag.cli search "message for aliens on Voyager" --method hybrid-rerank
-```
-
-`--method` is one of `dense` (default for `search`), `bm25`, `hybrid`, `rerank`,
-`hybrid-rerank`. `ask` always uses `hybrid-rerank`. Run `python -m rag.cli --help` for all
-commands, including ones for inspecting chunks, vectors and similarity.
-
-### Web page
-
-```bash
-streamlit run app.py                 # with `ollama serve` running; opens http://localhost:8501
-```
-
-Type a question to see the answer next to the five sources the model was given, with the
-cited ones opened. It listens only on your own computer, and usage statistics are turned
-off (`.streamlit/config.toml`). Stop it with Ctrl+C.
-
-### Using a paid model instead
-
-Copy `.env.example` to `.env`, set `LLM_PROVIDER` to `anthropic` or `openai`, and
-`pip install` the package of the same name. OpenAI also needs `LLM_MODEL`. For Claude, sign
-in with `ant auth login` or set `ANTHROPIC_API_KEY`; for OpenAI set `OPENAI_API_KEY`. Never
-commit `.env`. These two adapters have only been tested with fake clients, not against the
-live APIs.
-
-## Evaluation
-
-### Retrieval
-
-44 hand-labelled questions (`data/eval/questions.jsonl`, readable in
-`data/eval/review.md`). A label is a quote from an article; any chunk holding the whole
-quote counts as correct.
-
-| Method | recall@5 | recall@10 | MRR | nDCG@10 | hit@1 | hit@5 | hit@20 | median ms |
-|---|---|---|---|---|---|---|---|---|
-| dense (baseline) | 0.681 | 0.744 | 0.844 | 0.687 | 0.773 | 0.955 | 0.977 | 10.9 |
-| BM25 | 0.597 | 0.729 | 0.697 | 0.611 | 0.568 | 0.864 | 1.000 | 1.8 |
-| hybrid | 0.688 | 0.802 | 0.833 | 0.717 | 0.727 | 0.977 | 1.000 | 14.6 |
-| dense + rerank | 0.701 | 0.801 | 0.863 | 0.740 | 0.795 | 0.955 | 0.977 | 121.0 |
-| **hybrid + rerank** | **0.718** | **0.815** | **0.884** | **0.757** | **0.818** | **0.977** | **1.000** | 124.1 |
-
-Latency is from one machine and varies a little between runs. Against the baseline, the
-95% bootstrap interval for hybrid + rerank excludes zero only for nDCG@10
-(+0.071, from +0.004 to +0.140). With 44 questions, treat the other gains as unproven.
-
-By question type, baseline against hybrid + rerank:
-
-| Type | Questions | MRR | nDCG@10 |
-|---|---|---|---|
-| paraphrase | 14 | 0.672 → 0.820 | 0.508 → 0.698 |
-| detail | 11 | 0.955 → 0.927 | 0.734 → 0.787 |
-| direct | 13 | 0.865 → 0.862 | 0.717 → 0.693 |
-| confusable | 6 | 1.000 → 1.000 | 0.953 → 0.983 |
-
-### Generation
-
-`qwen3:4b-instruct` on the 44 questions above plus 10 that the articles cannot answer.
-
-| Check | Result |
-|---|---|
-| Unanswerable: said it does not know | 10 of 10 |
-| Answerable: a labelled chunk was among the 5 sources | 43 of 44 |
-| Answerable: gave an answer | 44 of 44 |
-| Answers citing a labelled chunk | 43 of 44 |
-| Answers citing a source number that does not exist | 0 of 44 |
-| Median seconds per question | 12.3 |
-
-**These checks do not measure whether answers are true.** Reading them showed errors that
-pass every check. For example, asked about carbon dioxide on Apollo 13, the model said the
-crew improvised *canisters*; the source says they improvised an *adapter* so that existing
-canisters would fit. All answers are in `results/generation.md`.
-
-### Reproducing
+The best score is a range because the vector database uses approximate search, which can return slightly different candidates each run. Ten runs split evenly between the two values. At 0.754 the 95% interval for the gain over the baseline is -0.001 to +0.139, so 44 questions are not enough to prove the improvement.
 
 ```bash
 for m in dense bm25 hybrid rerank hybrid-rerank; do python -m rag.cli evaluate --method $m; done
-python -m rag.cli summary
 python -m rag.cli diff baseline hybrid-rerank
-python scripts/rerank_depth.py
-python scripts/generation_check.py   # needs Ollama; reuses saved answers that are still valid
 ```
 
-To force every answer to be generated again, delete `results/generation.json` (about 12
-minutes on the development machine).
+**Answering**, with a small local model (`qwen3:4b-instruct`). I generated all 54 answers again on 2026-12-22. Seven were worded differently from the saved set, and the first two scores below did not change. The sentence checks use the answers saved on 2026-12-05, because those are the ones with labels.
 
-### Faithfulness check
+| Check | Result |
+|---|---|
+| Said "I don't know" when the articles had no answer | 10 of 10 |
+| Cited a passage labelled as holding the answer | 43 of 44 |
+| Sentences not supported by the source they cite | 7 of 65 |
+| Of those 7, caught by the automatic checker | 4 |
+| Supported sentences the checker flagged by mistake | 5 or 6 of 55, depending on the run |
 
-Does each sentence follow from the sources it cites? Two checks, scored on 65 sentences
-from the saved answers and 20 correct sentences with one error planted in each
-(`data/eval/faithfulness.jsonl`).
-
-| | Number rule | LLM judge |
-|---|---|---|
-| Real unsupported sentences caught | 0 of 7 | 4 of 7 |
-| Planted errors caught | 5 of 20 | 20 of 20 |
-| Supported sentences wrongly flagged | 0 of 55 | 6 of 55 |
-
-- The **number rule** flags a number that appears nowhere in the cited sources. It is
-  instant and cannot see swapped names or roles.
-- The **LLM judge** is `qwen3:4b-instruct` again, about 8 s per sentence. Of its 10 flags on
-  real sentences, 4 matched the labels. At least one of its explanations misquoted the
-  source, so read the source, not just the verdict.
-- Planted errors are blunt next to real ones; do not read 20 of 20 as real-world accuracy.
-- Three further sentences were labelled borderline and are left out above; the judge
-  passed all three.
-- Labels were written by an AI assistant before the judge ran and have not been
-  independently reviewed. The judge prompt was not tuned on them.
+Three more sentences were borderline and are left out of the last two rows.
 
 ```bash
-python -m rag.cli ask "Why was the Galileo spacecraft deliberately destroyed?" --check
-python scripts/faithfulness_eval.py    # needs Ollama; reuses saved verdicts
+python scripts/generation_check.py     # reuses the saved answers
+python scripts/faithfulness_eval.py    # reuses the saved verdicts
 ```
 
-## Lessons learned
+To start fresh, delete `results/generation.json` and `results/faithfulness.json` first. That took about 20 minutes on my Mac.
 
-1. **Build the test set before improving anything.** It turned "this looks better" into
-   numbers, and showed that several changes helped some questions and hurt others.
-2. **Labels are the weakest link.** The first labels missed correct passages that used other
-   words. Each time a new method surfaced unlabelled results, they had to be checked, or
-   that method would have been scored unfairly.
-3. **A reranker can only reorder what it is given.** The chunks answering the Voyager
-   "message for aliens" question ranked below the top 20 in dense search, so reranking could
-   not help. Adding keyword search brought them into the candidates.
-4. **Hybrid search alone was a mixed result** here: better for some questions, worse for as
-   many. Its value was as a wider net in front of the reranker.
-5. **Better ranking costs time.** Reranking took retrieval from about 11 ms to about 120 ms.
-   Next to roughly 12 s of local generation that hardly matters; in a search box it might.
-6. **Similar is not the same.** The embedding model scores "Voyager 1 was launched in 1977"
-   and the same sentence about Voyager 2 at 0.92, and a sentence and its negation at 0.78.
-7. **A real citation can sit on a wrong claim.** Checking citation numbers is easy;
-   checking that the source supports the sentence is a separate problem.
-8. **Verify the tests too.** One "unanswerable" question turned out to be answerable: the
-   check used to confirm it had cut off long sentences. The model was right and the label
-   was wrong.
+The questions, answer labels and support labels were drafted by an AI assistant and have not been independently reviewed.
 
-## Limitations and next ideas
+## One hard problem
 
-- The questions were drafted by an AI model that had read the articles, and have not been
-  independently reviewed. Most ask for a single fact.
-- Chunk sizes were compared only by chunk statistics, not by retrieval scores.
-- The 10 unanswerable questions are mostly easy to refuse.
-- The faithfulness check is optional, slow and misses subtle errors.
+One test question asks what message the Voyager probes carried for aliens. The answer is the Golden Record, but the right passages ranked 32nd or lower when searching by meaning. The reranker only sees the top 20, so it could not fix that.
+
+I added keyword search and merged the two lists by position, because their scores are on different scales. The right passage now reaches the reranker, which puts it first. Merging alone was a mixed result: it helped seven questions and hurt seven. It pays off as a wider net in front of the reranker.
+
+## Quick start
+
+You need Python 3 (tested on 3.13, on an Apple silicon Mac). The install includes PyTorch, so it is large.
+
+```bash
+git clone https://github.com/billcammz-vibe/rag-from-scratch.git
+cd rag-from-scratch
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+pip install -e .
+
+python -m rag.cli ingest    # split the articles into passages
+python -m rag.cli index     # downloads the embedding model once
+python -m rag.cli search "message for aliens on Voyager" --method hybrid-rerank
+```
+
+Search works at this point. For written answers, install [Ollama](https://ollama.com), run `ollama serve`, then in a second terminal:
+
+```bash
+ollama pull qwen3:4b-instruct    # 2.5 GB
+streamlit run app.py             # opens http://localhost:8501
+```
+
+Use `requirements-lock.txt` instead for the exact package versions. To use a paid model, see `.env.example`.
+
+## Tech choices
+
+| Choice | Reason |
+|---|---|
+| Plain Python, no RAG framework | Every step can be read and measured |
+| `bge-small-en-v1.5` embeddings | Runs locally and reads passages up to 512 tokens |
+| ChromaDB | Stores the index in a local folder, with no server |
+| BM25 keyword search | Finds passages that search by meaning ranks too low |
+| MiniLM cross-encoder | Reads the question and passage together before ranking |
+| Ollama with `qwen3:4b-instruct` | Free, and questions stay on your computer |
+| Streamlit | A small web page without separate frontend code |
+
+## Known limits
+
+- A real citation can sit on a wrong sentence, and the automatic checker missed 3 of 7. Check the source.
+- The test set is small, and most questions ask for a single fact. The 10 unanswerable questions are mostly easy to refuse.
+- Answers took about 9 to 12 seconds each on my machine.
+- The Claude and OpenAI options have only been tested with fake clients.
 - The article export drops most tables and some lists.
-- Possible next steps: harder questions, a stronger or independent faithfulness judge,
-  trying other chunk sizes, and comparing a larger generation model.
-
-## Project layout
-
-```
-data/raw/        article snapshot (revision ids recorded)
-data/eval/       questions and labels
-src/rag/         the library and command line
-scripts/         download, reranker depth experiment, generation check
-app.py           optional web page
-docs/            screenshots
-results/         saved evaluation runs and reports
-tests/           pytest suite
-PROGRESS.md      stage-by-stage log of decisions and results
-```
+- It is a local learning project, with no accounts, file uploads or hosting.
 
 ## License
 
-The code is released under the [MIT License](LICENSE). The article text is not covered by it;
-see below.
+The code is under the [MIT License](LICENSE). The article text comes from English Wikipedia under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Each file in `data/raw/` records its source and revision.
 
-## Data
-
-Article text is from English Wikipedia, licensed
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Each file in `data/raw/`
-records its source and revision. `scripts/download_data.py` fetches missing articles;
-`--force` replaces the snapshot with newer text, which can invalidate evaluation labels.
+The stage-by-stage build log is in [PROGRESS.md](PROGRESS.md).

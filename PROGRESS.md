@@ -160,10 +160,5 @@ Perseverance (rover), Opportunity (rover), Chandrayaan-3, Artemis program, Falco
     streamlit run app.py              # optional web page
 
 ## Publishing
-- Private GitHub repository `rag-from-scratch` created 2026-12-05. Not deployed anywhere.
-- The user chose to show the work through the repository rather than host it; screenshots
-  added in `docs/`. Making it public awaits the user's confirmation
-- MIT license added (code only). Commit history rewritten to use the GitHub noreply address
-- Repository deleted by the user and recreated from the rewritten history, so the old
-  commits are no longer served
-- Made public on 2026-12-05 at the user's request
+- Public on GitHub since 2026-12-05. Not hosted anywhere; screenshots are in `docs/`
+- MIT license (code only)
